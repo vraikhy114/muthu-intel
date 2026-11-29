@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-28T15:21:34.320314",
-  "date_label": "Saturday 28 November 2026",
+  "generated": "2026-11-29T16:25:43.242994",
+  "date_label": "Sunday 29 November 2026",
   "filter_days": 7,
   "summary": {
-    "total_stories": 66,
+    "total_stories": 72,
     "muthu_mentions": 1,
-    "competitor_changes": 2,
+    "competitor_changes": 0,
     "new_routes": 1,
     "events": 1,
-    "weather_alerts": 1
+    "weather_alerts": 0
   },
   "currency": [
     {
@@ -33,8 +33,8 @@
   "trends": [
     {
       "dest": "Algarve holidays",
-      "articles_24h": 4,
-      "bar": 48,
+      "articles_24h": 2,
+      "bar": 24,
       "articles": [
         {
           "title": "Golf contributes €4.4 billion to Portugal's economy and supports 94,000 jobs - Idealista",
@@ -52,9 +52,22 @@
     },
     {
       "dest": "Tenerife all-inclusive",
-      "articles_24h": 0,
-      "bar": 0,
-      "articles": []
+      "articles_24h": 2,
+      "bar": 24,
+      "articles": [
+        {
+          "title": "TUI discount codes for November – £350 off holiday bookings for Black Friday 2026 - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmSU9zZlZMZlZRUjZGbnlaek02M0Z5VW9zNm5YNXFrbnAzc0d3NUlIcXNETDd0b3BWb1JpaEVydUhFcURBeVV5cFNob2U5T0ZLRWk0Wlh6bV9TWGxSV01aQ2R1V3lPWFpyLTc1WTMzaW5yN291MkE?oc=5",
+          "age": "25 Nov",
+          "_ts": 1795605797.0
+        },
+        {
+          "title": "Air Canada Vacations’ 50% Black Friday Sale Ends Today for Tenerife and Las Vegas - Rus Tourism News",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbzNtdDhhVXgya0lzdUhXZmdjWG5SLS1jdjFVOFFvWWZRSTE4TzlBTDdsVEFHZkNvMXhUeFBsTlNwLVkzUldkb2hSdUdfZHkySlh2bnlTOHloY0djRTBzZTh4b2h4dFAteGFDcV9ZOFdmN0pKY1N1cXBCS1Jud21PRWRzS3kxVDNLX0JIM25JaU5ZcEpadHVhcGwzcW9UR3BHUmJEU0V3NGNuWW9oTkc5QkJvdU5PT0VJZ1k4SnlYVQ?oc=5",
+          "age": "2h ago",
+          "_ts": 1795955330.0
+        }
+      ]
     },
     {
       "dest": "Kenya safari",
@@ -64,19 +77,13 @@
     },
     {
       "dest": "Scotland Highlands hotel",
-      "articles_24h": 2,
-      "bar": 24,
+      "articles_24h": 1,
+      "bar": 12,
       "articles": [
-        {
-          "title": "The Black Friday travel deals actually worth your money - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0tUemlhNW1IcG16MHBMWkEzbUhDaTBBX3ByT1lQdGYyVF8xRDVOdDFHLTZZaTRpNG02cGNEX2F3RGpiSGJKeEZHVXpWU3h3WGhpUmFyNnZfQ2o5dUNWc3hBYUZyNUx5X1oxM2NZQ1BWSEtzUERYWTllV3RER3ctSF9Uajd2bHJmalMtckRJTU45bDhQYkg2RUl5R2dzclFhNmN5YUhn?oc=5",
-          "age": "25 Nov",
-          "_ts": 1795629600.0
-        },
         {
           "title": "Black Friday travel deals are here: Save up to 65% on hotels, cruises, and more - USA TODAY 10BEST",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0QlJ1MW9ncFU1djFCbFgzWlRPaWM5b2hDSjZESzdMNTFwRE1OTGdCMmNjSXdIYV9wd296djRDNlM2WHNxb2V2Nm1TcEhrX1ZkOFc5ZHlqMVlrUllRVWhUNFZsQ0lGYUVpMGVEcUh3?oc=5",
-          "age": "yesterday",
+          "age": "27 Nov",
           "_ts": 1795766400.0
         }
       ]
@@ -89,22 +96,9 @@
     },
     {
       "dest": "Jamaica all-inclusive",
-      "articles_24h": 2,
-      "bar": 24,
-      "articles": [
-        {
-          "title": "The 40 Best Resorts in the Caribbean: 2026 Readers’ Choice Awards - Condé Nast Traveler",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CLWJlbHBPd2lfNXIxWUc5WFk4akpPUmt4TUlrMGJOUXpIX2l5YnB1WG1kbTc5YjNocldXdlpycUJIZzJtM3FBcWV4cGF3TVNWbWNkU0wybGhyYnNEQ2Q5MWF0RW1IeUJRME9NVHpJdlphMU5tVTc1VTVBTUFjemM?oc=5",
-          "age": "25 Nov",
-          "_ts": 1795616929.0
-        },
-        {
-          "title": "Black Friday travel deals are here: Save up to 65% on hotels, cruises, and more - USA TODAY 10BEST",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0QlJ1MW9ncFU1djFCbFgzWlRPaWM5b2hDSjZESzdMNTFwRE1OTGdCMmNjSXdIYV9wd296djRDNlM2WHNxb2V2Nm1TcEhrX1ZkOFc5ZHlqMVlrUllRVWhUNFZsQ0lGYUVpMGVEcUh3?oc=5",
-          "age": "yesterday",
-          "_ts": 1795766400.0
-        }
-      ]
+      "articles_24h": 0,
+      "bar": 0,
+      "articles": []
     }
   ],
   "muthu": [
@@ -118,73 +112,73 @@
   ],
   "industry": [
     {
-      "title": "Ras Al Khaimah Strengthens Green Investment Strategy at RAK Energy Summit 2026",
-      "link": "https://www.travelandtourworld.com/news/article/ras-al-khaimah-strengthens-green-investment-strategy-at-rak-energy-summit-2026/",
+      "title": "UK Families Discover Affordable Christmas Adventures From Silverstone to the Coast",
+      "link": "https://www.travelandtourworld.com/news/article/uk-families-discover-affordable-christmas-adventures-from-silverstone-to-the-coast/",
       "source": "Travel & Tour World",
-      "age": "5m ago",
+      "age": "42m ago",
       "dot": "info"
     },
     {
-      "title": "Washington DC Begins Countdown to 2027 NFL Draft as Tourism Preparations Gather Pace",
-      "link": "https://www.travelandtourworld.com/news/article/washington-dc-begins-countdown-to-2027-nfl-draft-as-tourism-preparations-gather-pace/",
+      "title": "Skegness Tests Whether Tourism Growth Can Overcome Deep-Rooted Destination Stereotypes",
+      "link": "https://www.travelandtourworld.com/news/article/skegness-tests-whether-tourism-growth-can-overcome-deep-rooted-destination-stereotypes/",
       "source": "Travel & Tour World",
-      "age": "11m ago",
+      "age": "55m ago",
       "dot": "info"
     },
     {
-      "title": "Spain Advances Tourism Transformation Through Strategic Development and Stronger Aviation Connectivity Through Key Destinations",
-      "link": "https://www.travelandtourworld.com/news/article/spain-advances-tourism-transformation-through-strategic-development-and-stronger-aviation-connectivity-through-key-destinations/",
+      "title": "UK Winter Holidays Enter a Battle for Better Value as Travel Companies Compete on Price",
+      "link": "https://www.travelandtourworld.com/news/article/uk-winter-holidays-enter-a-battle-for-better-value-as-travel-companies-compete-on-price/",
       "source": "Travel & Tour World",
-      "age": "12m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "Idaho Ranks Fifth Among US States With the Highest Concentration of Gold Sites",
-      "link": "https://www.travelandtourworld.com/news/article/idaho-ranks-fifth-among-us-states-with-the-highest-concentration-of-gold-sites/",
+      "title": "Beddgelert Shows How Natural Landscapes Can Create Affordable British Holiday Experiences",
+      "link": "https://www.travelandtourworld.com/news/article/beddgelert-shows-how-natural-landscapes-can-create-affordable-british-holiday-experiences/",
       "source": "Travel & Tour World",
-      "age": "16m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "Alberta Steals Spotlight As Rising Canada Visitor Spending Fuels Tourism Job Gains",
-      "link": "https://www.travelandtourworld.com/news/article/alberta-steals-spotlight-as-rising-canada-visitor-spending-fuels-tourism-job-gains/",
+      "title": "Vietnam Beckons December Travel Enthusiasts With Ten Remarkable Year End Holiday Escapes",
+      "link": "https://www.travelandtourworld.com/news/article/vietnam-beckons-december-travel-enthusiasts-with-ten-remarkable-year-end-holiday-escapes/",
       "source": "Travel & Tour World",
-      "age": "16m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "US Listeria Outbreak Linked to Frozen Shakes Kills 14 Across 21 States: New Alert",
-      "link": "https://www.travelandtourworld.com/news/article/us-listeria-outbreak-linked-to-frozen-shakes-kills-14-across-21-states-new-alert/",
+      "title": "Biometric e-Gate Access Shapes International Travel as Maldives and Others Differ on Rules",
+      "link": "https://www.travelandtourworld.com/news/article/maldives-expands-biometric-e-gates-for-faster-travel-as-others-offer-different-access/",
       "source": "Travel & Tour World",
-      "age": "23m ago",
+      "age": "2h ago",
       "dot": "info"
     },
     {
-      "title": "Poland Shocks European Tourism Market With a Powerful 2026 Travel Boom",
-      "link": "https://www.travelandtourworld.com/news/article/poland-shocks-european-tourism-market-with-a-powerful-2026-travel-boom/",
+      "title": "US and More Global Markets Can Discover Tanzania’s Luxury Festive Wildlife Tourism Escapes",
+      "link": "https://www.travelandtourworld.com/news/article/us-and-more-global-markets-can-discover-tanzanias-luxury-festive-wildlife-tourism-escapes/",
       "source": "Travel & Tour World",
-      "age": "24m ago",
+      "age": "2h ago",
       "dot": "info"
     },
     {
-      "title": "Uganda And Guinea-Bissau Eye Tourism And Investment Boom In Kampala Talks",
-      "link": "https://www.travelandtourworld.com/news/article/uganda-and-guinea-bissau-eye-tourism-and-investment-boom-in-kampala-talks/",
+      "title": "Chaudière Crossing Union Bridge Faces Alternating Lane Closures Today for Maintenance",
+      "link": "https://www.travelandtourworld.com/news/article/chaudiere-crossing-union-bridge-faces-alternating-lane-closures-today-for-maintenance/",
       "source": "Travel & Tour World",
-      "age": "29m ago",
+      "age": "2h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Where to Stay in Jamaica: Montego Bay, Negril and Ocho Rios, From All-Inclusives to Cliffside Boutiques - stupidDOPE",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZkViRlI2QjhqMmM5YlQzUVl2UzJXWV9nckpRZ09SWG93UUVtajZXT09CSGxha3hmb0V5eFNoUk5ZbUtoTHhlTGNSbEdHdWxINnFlNm9uS0M3MkZRRmRmaGh0VnYwTkE3d0JkOVpKelppNEV2bU90WXVMTUpnRG9hZWptbDlTUzBfQVE?oc=5",
+      "source": "Google News",
+      "age": "22h ago",
       "dot": "info"
     },
     {
       "title": "Leonardo’s UK Loss Shows the Cost of Renting Hotels",
       "link": "https://skift.com/2026/11/27/leonardos-uk-loss-shows-the-cost-of-renting-hotels/",
       "source": "Skift",
-      "age": "23h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Hotel Tech’s Shelf Reaches 1,900 Products, Everyone Courts the Small-Company Traveler, and Promises Go Missing Between Sales and Operations",
-      "link": "https://www.hospitalitynet.org/editorial/4135730/hotel-techs-shelf-reaches-1900-products-everyone-courts-the-small-company-traveler-and-promises-go-missing-between-sales-and-operations",
-      "source": "HospitalityNet",
-      "age": "23h ago",
+      "age": "yesterday",
       "dot": "info"
     }
   ],
@@ -228,14 +222,14 @@
       "title": "H10 — General offers",
       "source": "H10",
       "link": "https://www.h10hotels.com/en/offers",
-      "dot": "new",
+      "dot": "info",
       "age": "today"
     },
     {
       "title": "H10 — Explore our hotels",
       "source": "H10",
       "link": "https://www.h10hotels.com/en/offers",
-      "dot": "new",
+      "dot": "info",
       "age": "today"
     },
     {
@@ -262,22 +256,29 @@
   ],
   "tourism": [
     {
-      "title": "France ski resorts 2026/27: prices and booking trends - KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeG14M0FYekpmU0xKU0J0dXNZZjRYbENwdzVWcUNqdlhwOHMxRU1CUDlUMHItakNaaDFyb3BGUzYyajFkeWlvQjBqUUEyLUFOd1E3TmlCOXc5allvMmNNWUdUTC1WOW1EVmlVR3ZTai1uLVpoWHpGTGtDOEZPblg2c3FjZWxLbFV4U1Y0eWZxYy1Uamt0bEcxbzQ4dFZvWi1JV09DV2tpMTZLeU5GRzllMFFEVEhyWlVQ?oc=5",
+      "title": "Tourism in 2025: global growth, uneven results by country - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWM4Zkhma3RXUV9ORmtpR3l4TWJxU2tkYUtoSzk0XzBRaUtrVkpxYjJ3S1c2clNYeDdrNHBaaVEtS0p1SG5SSjBVcHpFc210TjM4UmtvU0luSGZvOHFpT01HSDk3NkhIUDBLODFCbUY3YUNXV0xpUG5oRlpKaHlMYWVjOF83YW1Wdzh6WHdKX2RGY2oyT3Zjb0pqYWFvVTBwb2RZYXdMMWZfbU50dTJ2NUZVdnQ1cFlZ?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "13h ago",
+      "dot": "info"
+    },
+    {
+      "title": "October 2026 Tourism: Arrivals Down 2.7%, Nights Steady - News and Statistics - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzdlb0t4cGYwbm9NcEhsMUNGbzRMQ1J2Nlh5ZHpGaV9WZDVsUTdVQi1wUWVKcnhEMlphY0lfU2E1WlpLVGdwYlktUWRRTzJ2S2hWbnNWQXdwTlc0SkJ5bHl6WVAwLWV2SEw3NVJ3WlFaWUU0WVNDWDVWX3VhTnpRZ1Y3Yk9LRGdDVXNPRm14eWNPNWc?oc=5",
+      "source": "Google News",
+      "age": "27 Nov",
+      "dot": "info"
+    },
+    {
+      "title": "Ella Resorts: €1.15 Billion Investment Plan | Expansion into Italy and Spain | Concerns Over 2027 Bookings - money-tourism.gr",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOamp6OWt1eDdLSThhTHFCYmZpMm9ub0tUdnhXcnlEaWx3dV8tOFdsOHBiN1lXRUJVaHB4dzgxOWhkQmpkbng3VGRfMDZUMFY2cU1kRnd2V1o2WVlzUC02M1RMZmRYRkJ3WExvNVY3M3MzRFVGT2hESXpBQVM0czdyNlVOLWFuOVh5c2VSbG9qOTlFYWN1TzFJcGRQQ1A0RjRsUFpDS203bW1idzRUZk4xMll4cW1sMjBiVENuRmhGSFlEMnFwWjRSWnZR?oc=5",
+      "source": "Google News",
+      "age": "27 Nov",
       "dot": "info"
     },
     {
       "title": "Holiday Travel Demand Diverges As Hotel Searches Rise and Flight Bookings Lag - Hotel News Resource",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iWktSZ1NDdVBwQVZ5aGxWRk1oMHJJSlJOS0NwazNiaFZUVWd3N29OY204aWxNamlhcjZvS2FyNTNETkRTSEZadG1fZ2tUNGZ5RXNWWnlaUWtpQ19IeE5FMVp3?oc=5",
-      "source": "Google News",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "Thomas Cook India launches Europe Summer 2027 holidays with early-bird offers - scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREhscjA2aFVLOUI3Q3JjOEs4U1gwZHo4U0pMSFlrREtXM0VtWkhvM2sxRFNkVW5YUHJvNWVuYzJjM18wOGU4Y0ptenNYYTRfMlZkUkY0T0NSUUdqcWxNTWhGRG4tR0lvRWEyaXlpcDdXMXIyWXVYYjdoZWlxUzZkbVM2SUJyNGI2Rl9vT0VaYWQyZDRfaUd6MWM4ZGJFbHFIRGpXV0lNM1lqN3NXTXBzcHVGbHloOWg4U0pERGxNZw?oc=5",
       "source": "Google News",
       "age": "26 Nov",
       "dot": "info"
@@ -290,9 +291,9 @@
       "dot": "info"
     },
     {
-      "title": "Dubai and Middle East flight disruption: flight cancellations and route suspensions continue as Saudi Arabia confirms another attack - Condé Nast Traveller Middle East",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdEYtbXMyTFk3Q0h2RXZVWU9adFd3UTFRYVIwTmN6SzF6ZVVCeDZ1QkNqVWNfdkdYRlN2T2V6NlhJcExtWlM3NHBhMF9EUmd1VzRoVlhyc0ZUUzRMMlZUY0xiQ001OGJzRm9xajNRVUE1OUNsNktkWUhUNXMyb1hqakVaT25lNll4ZkhUS3NybFgwd1doRm9RbHU5dUVmdzNVbERwaGVuVTZ4UDk3dE9iMmtKaUJGdXpUa1c5ZG90QXN1WWFyN2dTTWRHNllhUnM1NkZwTmlWc3UzY2h5elBPOWFXeWRuWW15N3dQamVlUlJqRUhHYVNZSmtyaw?oc=5",
-      "source": "Google News",
+      "title": "Industry News: Highland Coast Hotels launch £99 winter breaks in Scotland’s far north - Scottish Tourism Alliance",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTTYyRG9IMzQxRVhoRUl0VEc5dnNGMnE5Rkw3LXJFMU5hU0lkZG5WZXpaZDh6Tm14b3llbE9IVlJFemFHZWFYaW9WcVZBR3lDNHFWa1JjeWNrTlZNYnBTbmJQTnFibFA2NHdHcm5rQkRKV3lLRG1IdjBWbjRoa2xhc3lEUHFUb3lhRmptOEFsekZGRHNHenNmcHFvTzZqdTIzN2YwRG9HRGRBaUZXOGwyZ1VNYjNLa20xTlBCSEZROGtKM1pycmZza0hDUE4?oc=5",
+      "source": "VisitScotland",
       "age": "25 Nov",
       "dot": "info"
     },
@@ -301,6 +302,13 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON3JyeGJOLVB2TTRzU1FwLWowT0JTb2kzaVZmcko0cjN6R3UyTFdQWHRtMTRvR3NxUFl2WE9xTFN0UEpPYTdTTlZXTXZyT3hJWEFzUXZ0UzRZczV1OFNOY3c2czdRT2NjVjZVdlNMdjhNN08yWWJycVhkeWt4UVotekdNdmFDNXhQdm5oZzdSSmJrUmlv?oc=5",
       "source": "VisitScotland",
       "age": "24 Nov",
+      "dot": "info"
+    },
+    {
+      "title": "Canada hotels extend RevPAR growth streak to 10 months - Travel Daily News International",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc3JjUTc0WjJPenAyZGxvcmZ5Q3VZYUtJRWRjeEdRU0pfOHlVbUpLekk4OFRWTlVreUo1SmFJaTlOX1hxaUxyNTJWVFNqNGZFanFDeERvc0c1WWF1VWJZQ2NTbVJvQktGUlp3Tng1ZUtTOE9XZjlDVEZLbnlLRXliLWZ0N0dNLVdyR205blR3?oc=5",
+      "source": "Google News",
+      "age": "23 Nov",
       "dot": "info"
     }
   ],
@@ -315,17 +323,38 @@
   ],
   "operators": [
     {
-      "title": "These Black Friday Hotel Deals Will Help You Save Hundreds on Your Next Getaway - Condé Nast Traveler",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41UjktREpvY25CMkZuZzVURFNseWZLRXZnR2ZROEJNdzMzblYtTkdnZWN0VGFHMS1DTzZZQ0dIZHY1bjhWUXZJU0lsZ296UGVOblJnanJva2FHWmI3VjFiWXN2WFVtSjVSYXNXQ29FM0dwaTJCaVJ3?oc=5",
+      "title": "Don’t Wait Until Next Week—Steep Travel Tuesday Deals Are Already Rolling In - Condé Nast Traveler",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ROTkyeDdoNlFKampQWlRVb3ZXYUJ1Z1dBNXVqYWk3OFp3clU4RlBhYkxTQ3BiTGl4TnV6b3piT1ZYMHFOMUEtR2VRTDJjcVFyMkwtcnJ1SnFhOFFqNmtGWGI1dGo4NmVJQnNhbllJNU94SUpPSTMzMw?oc=5",
       "source": "OTA",
-      "age": "16h ago",
+      "age": "yesterday",
       "dot": "info"
     },
     {
-      "title": "Brits ditch the winter chill for Tenerife as cruise bookings rise 42% this winter - TUI Group",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3Fndk92OVQ1Q1hoUGJWVG9lUjd5Q04yQnJlQ2VmYXpNR1dGREx1dDh2RjFEMzI1amMyNlI3WEtFTkVEQmlZaUx5MVdFS0RnTG1LWC1qY1JZejhNcmFCekk3ZFZoVG9tRzRFV0NiOGR0RWRoNkJXb1pZalM0czg3dGhwdWxqU1RUTEtTUVhHcmJwZUtockdtcDBzY0g0Y3lGM3hNbEZFWkp5Q0U0OExLZC1sNzBIS0NiUjRDN0ZMZw?oc=5",
-      "source": "TUI",
+      "title": "These Black Friday Hotel Deals Will Help You Save Hundreds on Your Next Getaway - Condé Nast Traveler",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41UjktREpvY25CMkZuZzVURFNseWZLRXZnR2ZROEJNdzMzblYtTkdnZWN0VGFHMS1DTzZZQ0dIZHY1bjhWUXZJU0lsZ296UGVOblJnanJva2FHWmI3VjFiWXN2WFVtSjVSYXNXQ29FM0dwaTJCaVJ3?oc=5",
+      "source": "OTA",
       "age": "yesterday",
+      "dot": "info"
+    },
+    {
+      "title": "The Best Black Friday Flight and Travel Deals of 2026 - BlackFriday.com",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UQkhhMjFVemhNYk9fVzNjV0hZYUtOTk83aWlmVWs3RHRPVmhuSVpUV1VtMVFJb3VHUWxYTkZWNzlJZ0pjVnpLTmFueFJpTWlOX3p4RENuSjJ0c3NwWFc5alBOcUltaUhfcmMyendJSGJjZw?oc=5",
+      "source": "OTA",
+      "age": "26 Nov",
+      "dot": "info"
+    },
+    {
+      "title": "TUI discount codes for November – £350 off holiday bookings for Black Friday 2026 - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmSU9zZlZMZlZRUjZGbnlaek02M0Z5VW9zNm5YNXFrbnAzc0d3NUlIcXNETDd0b3BWb1JpaEVydUhFcURBeVV5cFNob2U5T0ZLRWk0Wlh6bV9TWGxSV01aQ2R1V3lPWFpyLTc1WTMzaW5yN291MkE?oc=5",
+      "source": "TUI",
+      "age": "25 Nov",
+      "dot": "info"
+    },
+    {
+      "title": "Everyone Talks About Retiring to Portugal. Fewer Talk About the Tax Break That Ended or What Returning Costs - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV0tJcWk3em05ZU5LRWVyckM1NWhOY3J5NmN2SFR3MFBKaGVTU3Fqck9JRlZ0cEM2cVYxNlB3OHh1U1JmLU9Sb0NIS2FyMXAyZUFfZlZFLVRSWUhtWVhvRnpXUEM3V3FwNDlYaHI5TFgzLUJzUkpGRDQ1MjVwNG9YRm5mUVVrTmJXaHpMQUZoYkNhd1RVSDdMT2lDNWRJV2EtTDdWdmdKdk9XOVRPOFgweWpWQzlZWTVpSWdvUllxcTZENUtyTGZvWG5HZVB5c3pLUkhGQUNIc0x3VjduQkYxUU1HbXR1UVhGVFFVTjktZw?oc=5",
+      "source": "On The Beach",
+      "age": "24 Nov",
       "dot": "info"
     }
   ],
@@ -334,14 +363,14 @@
       "title": "UK retailers face solid Christmas but higher interest rates threaten spending in 2027, says Shore Capital - Yahoo Finance UK",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV2EyYV9IbExWWjN5WGhWTDdZZjNNT2VVMGlXN21lb1N0WnE2Q3hYc25jb1FIMnAyeGlCNk9jbGZUc1BaMHltSUVnSjBMWXJmdkVyYWRMSnNjUjgxVEtYX3RzazRMeGRUQjR2Z1J0SkFGWHBoM2xFZVVFbVhublBnNXVtZE5VT2FaN2c?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "27 Nov",
       "dot": "info"
     },
     {
       "title": "Bank of England Forecasts £100 Monthly Mortgage Increase - cwibc.co.id",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oSEtvaHhuZ1ZscUphS2RaOWc2NGxDNmtSUGRqUWN4MXpNdl9QcnZ6bWZEamE2dUZ0ZWRDSkZSMnpLNDdJdWdDekJGc0hOd2Y2dUNrTTJIQVgzeFcxeUhPeQ?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "27 Nov",
       "dot": "info"
     }
   ],
@@ -354,30 +383,29 @@
       "dot": "info"
     }
   ],
-  "weather": [
-    {
-      "title": "The six warmest holiday destinations in Spain for winter sun - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHA1N3JKMUZXS1lHUERpMk01WHpyZXBDcmNTMHFMekR0SThEV0pIMnZfRlFYa0pFblpJYktDUmNRU0I1RUJScjVjME5JbWkzWkpGaUcwSGlwWlp5ZlZjUUNNc2hQaklmQUVHeDBUVzFvX29tbmFyS0JYd3Q1Mi1ySW9oekpmWEpORGtVbERrWjRrQ09wWDk0QjJjMzY4ZU4ydmNRQXhrRTVuQQ?oc=5",
-      "source": "Google News",
-      "age": "25 Nov",
-      "dot": "info"
-    },
-    {
-      "title": "Where is hot in December? The best holiday destinations for winter sun in 2026 - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlgzQXV6V3Q2RVNXQ2pMN2l2Z0htcGlQTTYwTVF6OHFnT1VGU2N2QUdtNVNLT1k4WDJMSXRZWUJ0a3FYVWprRE1xbzlxWTNkekpLVV9VMnJuTlNiN0UweHhWZnhsNk4zZFRzNndQWmtpSlM1bzhhdlNQcWlweEZid0YtVklNbHJPY0dVbHR0c0RRT002SXNJRUJRZzJfcXlCMnhBMXJaeDNQZGFMMTVlWG1rUzY?oc=5",
-      "source": "Google News",
-      "age": "24 Nov",
-      "dot": "info"
-    },
-    {
-      "title": "Storms, heavy rain and hail forecast as weather warnings issued - The Portugal News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWkU5VmhMc3g4MmNTMHFiZmh2ZzNfYThaYUJZck9SalJyLWtwSFYweFRkSGtOeU1lbnNfVnduVUk3OGktdV9zVUNwT3VBMmJSTzhVRzRmU19lU0p6S0ZfR2hjRWZ2ZURhSmpLM1c1U0dRdVQyQ3BzWDJJenN2MGFTVnVsNmVXUWRnU3A2TmY4c0RLcFl1SVNFV0JkNk5mRVJzUzVxOHJ2M1NvX293MlBseXdOamhReXowdEE?oc=5",
-      "source": "Google News",
-      "age": "22 Nov",
-      "dot": "info"
-    }
-  ],
+  "weather": [],
   "reputation": [
+    {
+      "title": "Hôtel Beauvoisin Paris Pigalle: Review - La Revue des Hôtels",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaczhjVEdIblhYenJfQzgwOWh3NWNMYkROUXZVb0NlbElIV3J5VkpxOUY5RVpHRldobElidHRDN3c3TWc0Z05QeWkyODIyWmpMdnc1MXNIRktySjAxdU0yU2dUcF95b3o0ejhsRFRseUtCRDZ4LTNDOQ?oc=5",
+      "source": "Google News",
+      "age": "15h ago",
+      "dot": "info"
+    },
+    {
+      "title": "The Hôtel Beauvoisin in Pigalle, Paris: our review of a brand-new, quiet and well-located three-star - La Revue des Hôtels",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mWC1xTU9YM0tlUGpsWFBrcHJ0QXVYckU1dE4yaGZPUEp4eC1qT0ZkODFSbUdzbVhVLUNMNDB3TkRkZ3N2TXJmNjhRWk5WQVJjYXJISHNnVDRqSkhhbEd5VmZibjloNTh6aVV4QXkydzl6STBsTWFmUA?oc=5",
+      "source": "Google News",
+      "age": "21h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Hôtel Beauvoisin Pigalle Review: New & Quiet 3-Star - La Revue des Hôtels",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ycHpiSWFjblJxLW01RU1Vb1hlLXJnNTZELTNLdHFqczhVVlVTWW1kdXp1b29KYWpLNk80QUFKamF4RzJmV1hlaXptdWM4amxfR3JTTUdhYXpLenc4RFJybTQzZkRDclRJaG1BWXdMMG1nMG53bG9tRlNxX3RmZw?oc=5",
+      "source": "Google News",
+      "age": "21h ago",
+      "dot": "info"
+    },
     {
       "title": "Algarve crime figures fall as minister reviews regional security - Portugal Resident",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRk5LZl9kaGRyWHJoN242LVBmajl6OWpHR3kwbnh3LTlMaHZEamp6WENzZGVETFBBNkdldloyVm9ZMFEtSEgtZkd3bFE2YS1wRnJ3UUVldnJ4ZUVJc1hEbDE5am1IUGRjZ3lDUWlkb25Ra3hWbGtld0l5ZGx1WFVqd2p3WmRZUFNmWTJhQ1FRUQ?oc=5",
