@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-06T15:35:03.562882",
-  "date_label": "Sunday 06 December 2026",
+  "generated": "2026-12-07T19:52:32.432407",
+  "date_label": "Monday 07 December 2026",
   "filter_days": 7,
   "summary": {
-    "total_stories": 47,
+    "total_stories": 50,
     "muthu_mentions": 0,
-    "competitor_changes": 2,
-    "new_routes": 0,
+    "competitor_changes": 0,
+    "new_routes": 1,
     "events": 1,
     "weather_alerts": 0
   },
   "currency": [
     {
       "pair": "GBP / EUR",
-      "val": "1.199",
-      "delta": "unchanged",
-      "dir": "flat"
+      "val": "1.195",
+      "delta": "-0.004",
+      "dir": "down"
     },
     {
       "pair": "GBP / USD",
-      "val": "1.295",
-      "delta": "unchanged",
-      "dir": "flat"
+      "val": "1.299",
+      "delta": "+0.004",
+      "dir": "up"
     },
     {
       "pair": "EUR / KES",
@@ -39,54 +39,47 @@
     },
     {
       "dest": "Tenerife all-inclusive",
-      "articles_24h": 5,
-      "bar": 60,
+      "articles_24h": 3,
+      "bar": 36,
       "articles": [
-        {
-          "title": "Jet2holidays discount codes for December 2026 – £160 off all holidays - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3k0aXFOQ002WVh3SWZiTF9tZmVuUURUNmFBNEh3eUlCMFY5QTZmMVp5V3pnWlhhUENwbWlxUkN1cklsaE8yLXM3UF9nX1R6MmZIYXJNb0lpaUozMmc5RllZMm9hQkFYeWJJNHBxZzZHdDlCLTM3aHAyQWhLUGUwZWlLaGtacDZLQ0E?oc=5",
-          "age": "3 Dec",
-          "_ts": 1796308522.0
-        },
         {
           "title": "TUI discount codes for December 2026 – £350 Travel Tuesday code - The Independent",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmSU9zZlZMZlZRUjZGbnlaek02M0Z5VW9zNm5YNXFrbnAzc0d3NUlIcXNETDd0b3BWb1JpaEVydUhFcURBeVV5cFNob2U5T0ZLRWk0Wlh6bV9TWGxSV01aQ2R1V3lPWFpyLTc1WTMzaW5yN291MkE?oc=5",
-          "age": "1 Dec",
-          "_ts": 1796121540.0
+          "age": "4 Dec",
+          "_ts": 1796405043.0
+        },
+        {
+          "title": "Jet2holidays discount codes for December 2026 – £160 off all holidays - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3k0aXFOQ002WVh3SWZiTF9tZmVuUURUNmFBNEh3eUlCMFY5QTZmMVp5V3pnWlhhUENwbWlxUkN1cklsaE8yLXM3UF9nX1R6MmZIYXJNb0lpaUozMmc5RllZMm9hQkFYeWJJNHBxZzZHdDlCLTM3aHAyQWhLUGUwZWlLaGtacDZLQ0E?oc=5",
+          "age": "4 Dec",
+          "_ts": 1796405503.0
         }
       ]
     },
     {
       "dest": "Kenya safari",
-      "articles_24h": 1,
-      "bar": 12,
-      "articles": [
-        {
-          "title": "Luxury Travel 2027: Adventure Destinations Surge in Booking Data - News and Statistics - IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMVA0cGkxNGJZSGlqdHFCMkxWLTQyQU9mNHhSSVBZSktwcDZNZTc1OE5xZEEyR3phcVNQdWozNjI0TjJjVF9XU0FxNEc4MlZWZlRXNmswLVY2eVNfSXg0dEJad0ZrUklJZG9FNTdKejUxY3NUS1BmOUxZcEhFY1FqVEtWUXhGOTRWZHpIa2p3QkVkcHV1Qnc?oc=5",
-          "age": "30 Nov",
-          "_ts": 1796045635.0
-        }
-      ]
-    },
-    {
-      "dest": "Scotland Highlands hotel",
       "articles_24h": 0,
       "bar": 0,
       "articles": []
     },
     {
-      "dest": "Cuba holidays",
+      "dest": "Scotland Highlands hotel",
       "articles_24h": 1,
       "bar": 12,
       "articles": [
         {
-          "title": "Canada’s Missing Sun Destination: What’s Next for Cuba? - TravelPulse Canada",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTVlYay1LcHVuSm9GUndFbUFuV2xaX012TlZxS0NqbmozU3AxQ2ljOEJLXzZ3NHIzeFZXX2tNbktzR3Y1QkhsNTJ2ZUxMQ0h2b215M3pndGlsSlVRTzByRVp6WlpEd1NJc0JXaUZVdnUzb3FHWi12QmpzVmRjTUZfc3hmZzJQS1JGbzVBbGZfYzBubmZUenU0?oc=5",
-          "age": "30 Nov",
-          "_ts": 1796059140.0
+          "title": "Could You See the Best of Scotland in 10 Days? Here’s Exactly How - Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWl9pSVkxMWlabFVwUFdrUVFUVlNXbF9HeGVxUkQ0ajQtaXVWTVNKakZkeTk5dF9hdTFwX1lGb0VPeUZZUDdLeUNMNTR5WVpCdzMweHI5TzlRQ3kwS3ktNi1jX2RCcnFhMXR6YVdGSHRibDBjb3g4SEVubVZqV01ORlpqLW5uRFhvQ2NFVGh5ZFZ5Q0RoWDlmMmpwVzBraUFtZFRIM09odWNPdw?oc=5",
+          "age": "23h ago",
+          "_ts": 1796583840.0
         }
       ]
+    },
+    {
+      "dest": "Cuba holidays",
+      "articles_24h": 0,
+      "bar": 0,
+      "articles": []
     },
     {
       "dest": "Jamaica all-inclusive",
@@ -105,73 +98,73 @@
   "muthu": [],
   "industry": [
     {
-      "title": "Algarve Holiday Costs Could Climb as Albufeira Plans Major Tourist Tax Increase",
-      "link": "https://www.travelandtourworld.com/news/article/algarve-holiday-costs-could-climb-as-albufeira-plans-major-tourist-tax-increase/",
+      "title": "Four Remote Pacific Island Nations Quietly Remain the World’s Least Visited Places in 2026",
+      "link": "https://www.travelandtourworld.com/news/article/four-remote-pacific-island-nations-quietly-remain-the-worlds-least-visited-places-in-2026/",
+      "source": "Travel & Tour World",
+      "age": "5m ago",
+      "dot": "info"
+    },
+    {
+      "title": "Rome Unlocks Ancient Gladiator School in Major Boost for Italy’s Heritage Tourism",
+      "link": "https://www.travelandtourworld.com/news/article/rome-unlocks-ancient-gladiator-school-in-major-boost-for-italys-heritage-tourism/",
       "source": "Travel & Tour World",
       "age": "13m ago",
       "dot": "info"
     },
     {
-      "title": "Birmingham Targets Global Heritage Travellers With Historic English Anniversary Plans",
-      "link": "https://www.travelandtourworld.com/news/article/birmingham-targets-global-heritage-travellers-with-historic-english-anniversary-plans/",
+      "title": "Leduc Road Closure in Canada to Affect Travellers During CPKC Holiday Train Event",
+      "link": "https://www.travelandtourworld.com/news/article/leduc-road-closure-in-canada-to-affect-travellers-during-cpkc-holiday-train-event/",
       "source": "Travel & Tour World",
-      "age": "53m ago",
+      "age": "16m ago",
       "dot": "info"
     },
     {
-      "title": "West Midlands Railway Champions Affordable Student Mobility With Up to 50% Savings",
-      "link": "https://www.travelandtourworld.com/news/article/west-midlands-railway-champions-affordable-student-mobility-with-up-to-50-savings/",
+      "title": "Vietnam Expands Four-Country Network With New Da Nang to Osaka Kansai Vietjet Flights",
+      "link": "https://www.travelandtourworld.com/news/article/vietnam-expands-four-country-network-with-new-da-nang-to-osaka-kansai-vietjet-flights/",
       "source": "Travel & Tour World",
-      "age": "1h ago",
+      "age": "20m ago",
       "dot": "info"
     },
     {
-      "title": "Chicago and Nine Other US Airports Face Possible Flight Delays, With Denver Most at Risk",
-      "link": "https://www.travelandtourworld.com/news/article/chicago-and-nine-other-us-airports-face-possible-flight-delays-with-denver-most-at-risk/",
+      "title": "Africa Tops Global Tourism Growth as Emerging Destinations Attract More Travellers",
+      "link": "https://www.travelandtourworld.com/news/article/africa-tops-global-tourism-growth-as-emerging-destinations-attract-more-travellers/",
       "source": "Travel & Tour World",
-      "age": "1h ago",
+      "age": "30m ago",
       "dot": "info"
     },
     {
-      "title": "Formula 1 2027 Travel Packages Open New Doors to Europe’s Biggest Racing Weekends",
-      "link": "https://www.travelandtourworld.com/news/article/formula-1-2027-travel-packages-open-new-doors-to-europes-biggest-racing-weekends/",
+      "title": "Europe Travelers Face 110 Cancellations and 2,030 Delays at London, Paris, and More",
+      "link": "https://www.travelandtourworld.com/news/article/europe-travelers-face-110-cancellations-and-2030-delays-at-london-paris-and-more/",
       "source": "Travel & Tour World",
-      "age": "1h ago",
+      "age": "31m ago",
       "dot": "info"
     },
     {
-      "title": "Shanghai 88-Metre Quarry Hotel Leaves IHG for Hilton as Conrad Directory Listings Appear",
-      "link": "https://www.travelandtourworld.com/news/article/shanghai-88-metre-quarry-hotel-leaves-ihg-for-hilton-as-conrad-directory-listings-appear/",
+      "title": "European Festive Aviation Outlook Improves as Ryanair Unlocks Greater Aircraft Capacity",
+      "link": "https://www.travelandtourworld.com/news/article/european-festive-aviation-outlook-improves-as-ryanair-unlocks-greater-aircraft-capacity/",
       "source": "Travel & Tour World",
-      "age": "1h ago",
+      "age": "45m ago",
       "dot": "info"
     },
     {
-      "title": "Turkish Airlines Makes Istanbul Layovers Sweeter With Luxury Culinary Experiences",
-      "link": "https://www.travelandtourworld.com/news/article/turkish-airlines-makes-istanbul-layovers-sweeter-with-luxury-culinary-experiences/",
+      "title": "Zamna Lima 2026 in Peru Offers Techno Music and Unforgettable Travel Experiences",
+      "link": "https://www.travelandtourworld.com/news/article/zamna-lima-2026-in-peru-offers-techno-music-and-unforgettable-travel-experiences/",
       "source": "Travel & Tour World",
-      "age": "1h ago",
+      "age": "58m ago",
       "dot": "info"
     },
     {
-      "title": "No Minimum Budget or Group Size: Inside Indonesia’s Boom in Custom Corporate Outings",
-      "link": "https://www.travelandtourworld.com/news/article/no-minimum-budget-or-group-size-inside-indonesias-boom-in-custom-corporate-outings/",
-      "source": "Travel & Tour World",
-      "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Alila Kothaifaru Maldives, A Hyatt Resort, Invites Families to Stay Longer and Discover More Together",
-      "link": "https://www.hospitalitynet.org/news/4135869/alila-kothaifaru-maldives-a-hyatt-resort-invites-families-to-stay-longer-and-discover-more-together",
-      "source": "HospitalityNet",
-      "age": "8h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Capital One Acquired AI Travel Startup Outfit Labs: Scoop",
-      "link": "https://skift.com/2026/12/05/capital-one-acquired-ai-travel-startup-outfit-labs-scoop/",
+      "title": "Amadeus Nears Billion-Dollar Deal to Buy Hotel Revenue Management Leader Ideas: Scoop",
+      "link": "https://skift.com/2026/12/07/amadeus-nears-billion-dollar-deal-to-buy-hotel-revenue-management-leader-ideas/",
       "source": "Skift",
-      "age": "19h ago",
+      "age": "1h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Fairmont Is Revamping Gold to Sell More Privacy in Its Biggest Hotels",
+      "link": "https://skift.com/2026/12/07/fairmont-is-revamping-gold-to-sell-more-privacy-in-its-biggest-hotels/",
+      "source": "Skift",
+      "age": "1h ago",
       "dot": "info"
     }
   ],
@@ -212,18 +205,11 @@
       "age": "today"
     },
     {
-      "title": "H10 — General offers",
+      "title": "H10 Hotels strengthens its MICE strategy and seeks to expand its business in North America and the Caribbean - Travel2Latam",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQW5ORk1DVGtJZ05mWlFacVlGVDFUS3E1eXVJOFFpWVpXdHpIQlVBUXp6alUtUkd6VU1JYUs2YWtDdmNTSFRnYlh0TjhIbkNlSjdTUTNKcmRYSUo5N096QUh1MEJPX0RZUGh5NVhQVXVlVGYwX0pUTzROVURUWC11bG5UMS1KRXozbzNDaDhuSHp1VWZKaHlCSGNpY3FPLXlrVUJDb2toVzczUThnNl9MeEVlSngtR2cwS0Riek1UUXZZbXRBLVFnOXpVNmtNYVBVSmVKUUxBMEdOYlp1TTl6TU9qNEI1eEVN?oc=5",
       "source": "H10",
-      "link": "https://www.h10hotels.com/en/offers",
-      "dot": "new",
-      "age": "today"
-    },
-    {
-      "title": "H10 — Explore our hotels",
-      "source": "H10",
-      "link": "https://www.h10hotels.com/en/offers",
-      "dot": "new",
-      "age": "today"
+      "age": "4 Dec",
+      "dot": "info"
     }
   ],
   "tourism": [
@@ -231,7 +217,7 @@
       "title": "The Park Hyatt Brand Looks to Lisbon for its Next Iconic Address - Hyatt Newsroom",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DUDh3cGxvYXR5V2NvVlZRYUg2Zmg1RHFYVjVnOWNaZzhVaTJFUDVQejJmODJRR1JvQm5wMnBpQmEtODBQNDdaamoxc2t1cTUzY18xYQ?oc=5",
       "source": "Google News",
-      "age": "23h ago",
+      "age": "5 Dec",
       "dot": "info"
     },
     {
@@ -242,9 +228,9 @@
       "dot": "info"
     },
     {
-      "title": "Serbia in 2026: tourism growth and changing travel costs - KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUJhakYtR2ZRVlJlQUtfVlMtSVdHNEVBNElvbGJMdWZQcDJiY0ZveTEycm0tb0NFaUFiYjBrbll1X19XYjdRdER2U0FzYkN6eU9KWkVsOFI1ZURLUUNfdWxxeXpJQVFGSXhzMk1IMXgxajZ0Q2kxQzEyY242WHBGckNRSVZ1ckFTTWd5SmNuYzhBMGR6SzhGQlJlY1hQdkd6anQ2WHRWZ3dDRms5a1FvejFmYjZ5RjNO?oc=5",
-      "source": "Google News",
+      "title": "“We won’t be able to sustain a tourism levy” Kenny McMillan, MD at Highland Coast Hotels - Boutique Hotelier",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmY0VGJDbV9nX1VfbTdyeWZfQ3dzZGZ6dXJpRWtUYVA5VzJOUnRpQTI1V1dQYlhnaXBJT2VPeVAxS19DdXhaSEd6b0x4MFVDcFp3Z0JHZjZiWjZNbnRUT2luVUJjenZ2Ymc2VFZnZlhpQzlPeEJ6VGZXN1FXb2QzekJ4MUZaSnNpUFRLSWpJNUs2N25idkJyN3BEakdoRDBYTjBBcW9ZUkg2aDFUT095QndkNUE0X0pXY2c?oc=5",
+      "source": "VisitScotland",
       "age": "2 Dec",
       "dot": "info"
     },
@@ -254,23 +240,17 @@
       "source": "VisitScotland",
       "age": "1 Dec",
       "dot": "info"
-    },
+    }
+  ],
+  "airline": [
     {
-      "title": "Canada’s Missing Sun Destination: What’s Next for Cuba? - TravelPulse Canada",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTVlYay1LcHVuSm9GUndFbUFuV2xaX012TlZxS0NqbmozU3AxQ2ljOEJLXzZ3NHIzeFZXX2tNbktzR3Y1QkhsNTJ2ZUxMQ0h2b215M3pndGlsSlVRTzByRVp6WlpEd1NJc0JXaUZVdnUzb3FHWi12QmpzVmRjTUZfc3hmZzJQS1JGbzVBbGZfYzBubmZUenU0?oc=5",
+      "title": "Ember Adds an Inverness Airport Stop to Its Aberdeen Route Jan. 20 - https://deeparrival.com/",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YWnVkZDcyTDFfbXQ3MGZ3RDhaRmhpY0JvWGdrWURVYXVOQmgtM2J3Z0RWYWtaMHZRZWJHb1JGdXBRMWJRaUhvRE8yb3J1UkczSUNoRlZKazdvWHdtWXFXb2dLNWh2akR3UUtLZk82VHJoTDduTUVEekRRZFJDOVk?oc=5",
       "source": "Google News",
-      "age": "30 Nov",
-      "dot": "info"
-    },
-    {
-      "title": "These are the top 10 destinations Australians are booking this summer - Time Out Worldwide",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDczYWxkU1JHSjlmd1JFcUFlTnJDa0dfeE54OWF0dnJSM3BBRzhDbFhlUXluV1QxMC1RMWt0b1BtYmtjTV82amt3VXV5Ti1fTGxIdHk5RUR1ZVZacGFIcVBwbzBBWkQ3dklOTkdrNGNaazdPNGNQMjdPVzdYbF8td3BHenowbWtZY2wwTXItTjdJMUh4RHNNWHNRYVdxQl9QREZIeGdmcTRJaUM0ZXRtUnhGY0JDdw?oc=5",
-      "source": "Google News",
-      "age": "30 Nov",
+      "age": "12h ago",
       "dot": "info"
     }
   ],
-  "airline": [],
   "operators": [
     {
       "title": "The Must-Book 2026 Travel Tuesday Deals Ending Tonight - Condé Nast Traveler",
@@ -289,15 +269,15 @@
   ],
   "macro": [
     {
-      "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
-      "source": "Google News",
+      "title": "The best tried and tested luggage brands to take on holiday, tried and tested - Good Housekeeping",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOFZGTi1xQ0FSV3ZBODFiU0N2cldaOV9HZW9vN2tfOW9VYlBjSFIzOEF5V3pfeWlJQkRKNWw1OVJ4b2Q4N1FuLTZsTTk4cktoT1NZeFFTUWlxcnNsZmpRZ3A4Wmw4bWs0bjQ2VUhuSW9PeV9GUVI0elI2ZV9vclpCNTJuS1dOQ2JOQWFmcWRXMnpFTmJFLVdpTFRvMA?oc=5",
+      "source": "ONS",
       "age": "1 Dec",
       "dot": "info"
     },
     {
-      "title": "Europe Leisure Market Size, Share & Trends Report to 2034 - Market Data Forecast",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01bXZfR2NIblpMamNjblNlNVk3emVROFdEUmw2b01KdEpFYWVNNUpwenNCZXdESTFSVUhxcDhtMFNGSDJWR0hmX01kWE1IQVk3WWM1azZZRFUtV2MyU0VJRVBBaGFITWtLcy16YUdXTXRzbnRwd0hkSnplbw?oc=5",
+      "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
       "source": "Google News",
       "age": "1 Dec",
       "dot": "info"
@@ -308,7 +288,7 @@
       "title": "How to maximise your annual leave for 2026. The ultimate hack into unlocking longer holidays - Skyscanner",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYVZINnBhbVg1cXhXS1M1Ny1JTmtYUnZXS3BfYUUwbHRxbGt4LTQxNERUam9nZUJuVWV6V0otVHRUVW5PWVB2SU9tUzBHZ2NLWmdRbEhaX1dmc09jRV9RbUZEa25aMFN6TkZKOUlaU2tCTU1aUHhCS04xREFUN1NISDN6S2h5dUVnMjhKeVBfZkFQQQ?oc=5",
       "source": "Google News",
-      "age": "17h ago",
+      "age": "yesterday",
       "dot": "info"
     }
   ],
