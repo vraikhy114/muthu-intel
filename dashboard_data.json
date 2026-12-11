@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-09T20:19:19.038510",
-  "date_label": "Wednesday 09 December 2026",
+  "generated": "2026-12-11T23:11:23.861725",
+  "date_label": "Friday 11 December 2026",
   "filter_days": 7,
   "summary": {
-    "total_stories": 55,
+    "total_stories": 52,
     "muthu_mentions": 0,
-    "competitor_changes": 0,
-    "new_routes": 4,
-    "events": 2,
+    "competitor_changes": 2,
+    "new_routes": 3,
+    "events": 1,
     "weather_alerts": 0
   },
   "currency": [
     {
       "pair": "GBP / EUR",
-      "val": "1.199",
-      "delta": "+0.002",
-      "dir": "up"
+      "val": "1.198",
+      "delta": "-0.001",
+      "dir": "down"
     },
     {
       "pair": "GBP / USD",
-      "val": "1.305",
-      "delta": "+0.006",
-      "dir": "up"
+      "val": "1.296",
+      "delta": "-0.006",
+      "dir": "down"
     },
     {
       "pair": "EUR / KES",
@@ -45,14 +45,14 @@
         {
           "title": "TUI discount codes for December 2026 – £350 Travel Tuesday code - The Independent",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmSU9zZlZMZlZRUjZGbnlaek02M0Z5VW9zNm5YNXFrbnAzc0d3NUlIcXNETDd0b3BWb1JpaEVydUhFcURBeVV5cFNob2U5T0ZLRWk0Wlh6bV9TWGxSV01aQ2R1V3lPWFpyLTc1WTMzaW5yN291MkE?oc=5",
-          "age": "7 Dec",
-          "_ts": 1796660259.0
+          "age": "9 Dec",
+          "_ts": 1796830934.0
         },
         {
-          "title": "On the Beach Discount Codes for December 2026 - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc3FneDRhY2hlSDAzb19heHZ2NlNEbzZMbTZJRGR6S19xZ3Y3R1Ztb0hKR3lrSHdqYTlLaXRvSjlCX01Sb0NlNlU4RkRva0xWOGVJT0VlOTNMMFBkbV9ETE54UnBuYzB6RVpJV3EzTXdlQm84MG0tdXZjcHdWYkJnNldn?oc=5",
-          "age": "4 Dec",
-          "_ts": 1796405191.0
+          "title": "Air Canada: New Destinations and Flight Schedule 2026-2027 - Milesopedia",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGUydUY0ZkJVLVFETjlISVhPSE9rVE1yV20yRC1xQ3RhVmgwXzhjWENRdlhZU1l4dC1IbmIzQWFkbFNwckItWW1zRlpBUTM2bkMzRXNXbVA5NXpJVXRrQkI0RTV2MWRNZElrVWxYWlQ4bkdFcTdtVTBCUC1iY3p0ZWR3R1pFcERGRmIw?oc=5",
+          "age": "8 Dec",
+          "_ts": 1796734800.0
         }
       ]
     },
@@ -62,34 +62,28 @@
       "bar": 24,
       "articles": [
         {
-          "title": "Best Kenya Safari Tours & Tips as 2027 Bookings Open - openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUlFLZXNMaU1wclh5RkkzMW1RaFc2X29oNFgwbVZlUk9PcC1kQjBna1hkdEdzMno3ajg0TnBLdEJpR1hfdmlQYW45WGNhM255NmJ3UUo1a3hPYVJ1dFloZFVpWEZlTUJiLVBzdlpWTzFrQ3l2b3pNQ0lTVzVmMVpXVFc4VzZPUGRxb1hFcUVlMA?oc=5",
-          "age": "13h ago",
-          "_ts": 1796798227.0
+          "title": "Kenya Railways buys five locomotives for passenger services - 5050 Markets Kenya",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUFYxQ0tpX1JFbHlNb2U2Yl8tNkJjdy04ZlFvZjk2NEVtbWhrV293aWI4ckpHdVlqMUpWbnlBa1FtN19Eb3NPTmZOa1YzLVlEMzE4NFNiVGxZUEdWLWFXUW81bk84U2FiMnhHRU9ya1FEODZFSGxz?oc=5",
+          "age": "1h ago",
+          "_ts": 1797024727.0
         },
         {
-          "title": "Book your December flights early to avoid last-minute fare spikes - HapaKenya -",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaEV4Mlp0cGtST3pjTmJqRGJSWlJWOVo2QUgtV0w2aWpwY042Z0JmSXEtUnBpQkNFYkR4alY5WFhReVR1YkJtZkhsOTgzdEN5ak1EbzdqM240V1owZVNLNFVPVTVKWTVwUzEyVkNWcDFMcFlqdVladnRoTUpXeTducmw4TnJLSHBCa3JGTkVlWHY5UlhPM0JLbF9aWGpmZ0NJ?oc=5",
-          "age": "yesterday",
-          "_ts": 1796717272.0
+          "title": "Best Kenya Safari Tours & Tips as 2027 Bookings Open - openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUlFLZXNMaU1wclh5RkkzMW1RaFc2X29oNFgwbVZlUk9PcC1kQjBna1hkdEdzMno3ajg0TnBLdEJpR1hfdmlQYW45WGNhM255NmJ3UUo1a3hPYVJ1dFloZFVpWEZlTUJiLVBzdlpWTzFrQ3l2b3pNQ0lTVzVmMVpXVFc4VzZPUGRxb1hFcUVlMA?oc=5",
+          "age": "9 Dec",
+          "_ts": 1796798227.0
         }
       ]
     },
     {
       "dest": "Scotland Highlands hotel",
-      "articles_24h": 2,
-      "bar": 24,
+      "articles_24h": 1,
+      "bar": 12,
       "articles": [
-        {
-          "title": "Could You See the Best of Scotland in 10 Days? Here’s Exactly How - Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWl9pSVkxMWlabFVwUFdrUVFUVlNXbF9HeGVxUkQ0ajQtaXVWTVNKakZkeTk5dF9hdTFwX1lGb0VPeUZZUDdLeUNMNTR5WVpCdzMweHI5TzlRQ3kwS3ktNi1jX2RCcnFhMXR6YVdGSHRibDBjb3g4SEVubVZqV01ORlpqLW5uRFhvQ2NFVGh5ZFZ5Q0RoWDlmMmpwVzBraUFtZFRIM09odWNPdw?oc=5",
-          "age": "6 Dec",
-          "_ts": 1796583840.0
-        },
         {
           "title": "Why Cabot Highlands is a must-play on your Scottish golf adventure - Yahoo",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnVmTy11dWlaTEd0MlJkWTJ2d25HMnkxWUFrSGI1S0lsRXBtUnMzZl9ySW9ZZ3FZeHRpOEV2WFVNQy1DZXRrWlZtd1Q2STFyM1VqSld0RnV6bjM1cl9LcEgxYTRPWEFQLW5Sek1iRWU1czJsR1dGX3NfeG5WX1pJY2JkdkJaLXpPY3dhUTJReXZDSzV2MkZWQV82MW1jTVhNamtkY2NVQVRGSFNiR0E?oc=5",
-          "age": "16h ago",
+          "age": "9 Dec",
           "_ts": 1796785620.0
         }
       ]
@@ -110,73 +104,73 @@
   "muthu": [],
   "industry": [
     {
-      "title": "Canada Plans Digital Border Overhaul to Unlock Smoother Road Trips for US Travellers",
-      "link": "https://www.travelandtourworld.com/news/article/canada-plans-digital-border-overhaul-to-unlock-smoother-road-trips-for-us-travellers/",
+      "title": "US Winter Travel Builds Momentum as American Airlines Plans Nearly 130,000 Flights",
+      "link": "https://www.travelandtourworld.com/news/article/us-winter-travel-builds-momentum-as-american-airlines-plans-nearly-130000-flights/",
       "source": "Travel & Tour World",
-      "age": "21m ago",
+      "age": "7m ago",
       "dot": "info"
     },
     {
-      "title": "Europe Academic Heritage Destinations Spark Fresh Interest Among Global Tourists",
-      "link": "https://www.travelandtourworld.com/news/article/europe-academic-heritage-destinations-spark-fresh-interest-among-global-tourists/",
-      "source": "Travel & Tour World",
-      "age": "22m ago",
-      "dot": "info"
-    },
-    {
-      "title": "UN Tourism Data Reframes 2026 Gains as These Two Countries Lead Global Rankings",
-      "link": "https://www.travelandtourworld.com/news/article/un-tourism-data-reframes-2026-gains-as-these-two-countries-lead-global-rankings/",
-      "source": "Travel & Tour World",
-      "age": "28m ago",
-      "dot": "info"
-    },
-    {
-      "title": "California Business Travel Gets a Fresh Boost as La Jolla Attracts Tech Professionals",
-      "link": "https://www.travelandtourworld.com/news/article/california-business-travel-gets-a-fresh-boost-as-la-jolla-attracts-tech-professionals/",
-      "source": "Travel & Tour World",
-      "age": "30m ago",
-      "dot": "info"
-    },
-    {
-      "title": "Florida Braces for Holiday Travel Rush as US Airfares Jump and Nine in Ten Drive",
-      "link": "https://www.travelandtourworld.com/news/article/florida-braces-for-holiday-travel-rush-as-us-airfares-jump-and-nine-in-ten-drive/",
+      "title": "UK Travellers Unlock Six European Escapes as Wizz Air Adds Flights From £35",
+      "link": "https://www.travelandtourworld.com/news/article/uk-travellers-unlock-six-european-escapes-as-wizz-air-adds-flights-from-35/",
       "source": "Travel & Tour World",
       "age": "35m ago",
       "dot": "info"
     },
     {
-      "title": "Canada Boosts Winter Tourism With Charlottetown Christmas Festival Through 2027",
-      "link": "https://www.travelandtourworld.com/news/article/canada-boosts-winter-tourism-with-charlottetown-christmas-festival-through-2027/",
+      "title": "Croatia Embraces Wellness Travel Amid Rising Holiday Costs",
+      "link": "https://www.travelandtourworld.com/news/article/croatia-embraces-wellness-travel-amid-rising-holiday-costs/",
       "source": "Travel & Tour World",
-      "age": "38m ago",
+      "age": "39m ago",
       "dot": "info"
     },
     {
-      "title": "Italy and Four Other Nations Reshape Global Travel With Smarter Holiday Options for 2027",
-      "link": "https://www.travelandtourworld.com/news/article/italy-and-four-other-nations-reshape-global-travel-with-smarter-holiday-options-for-2027/",
+      "title": "Bangladesh Expands Its Hospitality Portfolio as Royal Park Hotel Dhaka Radisson Comes",
+      "link": "https://www.travelandtourworld.com/news/article/bangladesh-expands-its-hospitality-portfolio-as-royal-park-hotel-dhaka-radisson-comes/",
+      "source": "Travel & Tour World",
+      "age": "39m ago",
+      "dot": "info"
+    },
+    {
+      "title": "Hyatt Unbound Collection Adds Cayo Levantado Resort to Boost Tourism in Dominican Republic",
+      "link": "https://www.travelandtourworld.com/news/article/hyatt-unbound-collection-adds-cayo-levantado-resort-to-boost-tourism-in-dominican-republic/",
+      "source": "Travel & Tour World",
+      "age": "40m ago",
+      "dot": "info"
+    },
+    {
+      "title": "Hyatt Hotels in Mexico Expands With Bold All-Inclusive Resorts",
+      "link": "https://www.travelandtourworld.com/news/article/hyatt-hotels-in-mexico-expands-with-bold-all-inclusive-resorts/",
+      "source": "Travel & Tour World",
+      "age": "40m ago",
+      "dot": "info"
+    },
+    {
+      "title": "ITC Hotels Marks 50 Years With 160 Hotels",
+      "link": "https://www.travelandtourworld.com/news/article/itc-hotels-marks-50-years-with-160-hotels/",
       "source": "Travel & Tour World",
       "age": "41m ago",
       "dot": "info"
     },
     {
-      "title": "Aroya Cruises Ignites Mediterranean Winter Travel with Festive New Year Sailings",
-      "link": "https://www.travelandtourworld.com/news/article/aroya-cruises-ignites-mediterranean-winter-travel-with-festive-new-year-sailings/",
-      "source": "Travel & Tour World",
-      "age": "52m ago",
-      "dot": "info"
-    },
-    {
-      "title": "For Seasonal Hotels, the Hardest Days of Winter Operations Are the First and the Last",
-      "link": "https://www.hospitalitynet.org/opinion/4135961/for-seasonal-hotels-the-hardest-days-of-winter-operations-are-the-first-and-the-last",
-      "source": "HospitalityNet",
-      "age": "58m ago",
-      "dot": "info"
-    },
-    {
-      "title": "Navan Says the Ground Stop Proved What Personal AI Agents Can’t Do",
-      "link": "https://skift.com/2026/12/09/navan-says-the-ground-stop-proved-what-personal-ai-agents-cant-do/",
+      "title": "Tour Operators Scramble as International Groups Lose Break on $100 Park Fee",
+      "link": "https://skift.com/2026/12/11/tour-operators-react-national-park-fee-change-international-groups/",
       "source": "Skift",
-      "age": "1h ago",
+      "age": "41m ago",
+      "dot": "info"
+    },
+    {
+      "title": "Kenya Welcomes Discover Collection Lemomo for Exclusive Safari Holidays in 2027",
+      "link": "https://www.travelandtourworld.com/news/article/kenya-welcomes-discover-collection-lemomo-for-exclusive-safari-holidays-in-2027/",
+      "source": "Travel & Tour World",
+      "age": "42m ago",
+      "dot": "info"
+    },
+    {
+      "title": "JK Place Unifies Guest Payments Across Its Luxury Portfolio With Canary's Digital Authorizations",
+      "link": "https://www.hospitalitynet.org/casestudy/4135992/jk-place-unifies-guest-payments-across-its-luxury-portfolio-with-canarys-digital-authorizations",
+      "source": "HospitalityNet",
+      "age": "3h ago",
       "dot": "info"
     }
   ],
@@ -217,33 +211,40 @@
       "age": "today"
     },
     {
-      "title": "H10 Hotels reopens the Playa Meloneras in southern Gran Canaria after a three-year renovation and elevates it to the luxury brand Horizons Collection - Maspalomas 24h",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTNKZ3NjTWVsVW03UktYWS1VQ2hsVmF2V3lGSVFGSFhoTVlzREstaVpUekhSNDYyMlh4QjlCUl9QVFJuaXY0QWgyVkF4UmVIdGJCZ1VOTVRMNVFISXFIWlNMb1ByX1FFZFhPUmJwdVh6TzU0dmhjRXYzaG84cXQ2empBVFA3MWFpSHFaVE5sWXM3dHhEUC1kck5xbWRwTlMtdktCNmt4T0Z5bWE3VkdHRXJTUQ?oc=5",
+      "title": "H10 — General offers",
       "source": "H10",
-      "age": "7 Dec",
-      "dot": "info"
+      "link": "https://www.h10hotels.com/en/offers",
+      "dot": "new",
+      "age": "today"
     },
     {
-      "title": "H10 Hotels strengthens its MICE strategy and seeks to expand its business in North America and the Caribbean - Travel2Latam",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQW5ORk1DVGtJZ05mWlFacVlGVDFUS3E1eXVJOFFpWVpXdHpIQlVBUXp6alUtUkd6VU1JYUs2YWtDdmNTSFRnYlh0TjhIbkNlSjdTUTNKcmRYSUo5N096QUh1MEJPX0RZUGh5NVhQVXVlVGYwX0pUTzROVURUWC11bG5UMS1KRXozbzNDaDhuSHp1VWZKaHlCSGNpY3FPLXlrVUJDb2toVzczUThnNl9MeEVlSngtR2cwS0Riek1UUXZZbXRBLVFnOXpVNmtNYVBVSmVKUUxBMEdOYlp1TTl6TU9qNEI1eEVN?oc=5",
+      "title": "H10 — Explore our hotels",
       "source": "H10",
-      "age": "4 Dec",
-      "dot": "info"
+      "link": "https://www.h10hotels.com/en/offers",
+      "dot": "new",
+      "age": "today"
     }
   ],
   "tourism": [
     {
+      "title": "African Tourist Arrivals to Zanzibar Jump 58% in 2026 - Uchumi360",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MczRyYVVaUFpyMU9kRTBNdlJRaUVZbkhVU0piQzJ6VHFOellCRmt6ZEt1UXRLaEd5RXdnbW1JbTBMc2RvSEdsT19ESkd5OHFjbWdxd3RtajQ4d2pTOC1DZUstcmhEM1NyZzM0Nmp5WWRWcWs3dUxRMENmSnlCNW8?oc=5",
+      "source": "KTB",
+      "age": "yesterday",
+      "dot": "info"
+    },
+    {
       "title": "Travel Industry Trends 2026: What Hoteliers Need to Know For 2027 - By Joe Hanly - Hotel News Resource",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41a2JfektOYW9LelF0QWpSZ3VaM2pDT0drU3UwZXowdmdJZGx0bGtELW5GSFV1ZW1CZGRYT25ld3FmOXUxcjdxaWwxTlUyRGdIajR3V1JYeHBvX0lrU29WZjJn?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "8 Dec",
       "dot": "info"
     },
     {
       "title": "Women's World Cup 2027 Power Rankings: Alarm bells ring for USWNT after Jamaica defeat while England, Netherlands & more seal qualification - Goal.com",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUHByTU85X0NiTUUzalJIN083UWFPYnhscl9fay1YLVVuY2pNbzRSbndLd1RKN2FNdUdxYkpDa29fMlBudnd4a1hZd1RaOXo5aC1GcGpZb0JNSWwtWWJqbFM4dnhoanU2S0ZxcEpWbjRBeXZQdjhNSlEtXzlxd2NLSzdKLXk0R3JtNlk2MnQ5UFVfZWpnTndnQg?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "8 Dec",
       "dot": "info"
     },
     {
@@ -261,13 +262,6 @@
       "dot": "info"
     },
     {
-      "title": "Shanghai reaches 10 million international arrivals as China extends visa-free entry until 2028 - Travel Daily News Asia-Pacific",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUFFmLXRhaWk1RHQwRl9wSGNwR050Q2Rfa3l1OVpPc1h3X0hMRWJ3Mm12bFhwbVpZMS0ybzVBRGpWUGpHblFKRUVObnk0bGpGUm9kNmZtV1BNeUpGX0drX21kU29FNlFLM2hWMHdYQzNMTURhTzktMGU5SjVEcEkya2tuLUJPdEM3VGEyMlJldzk1TnIxVUlKOXVGYnYyaTZiVVM3R3BwTQ?oc=5",
-      "source": "Google News",
-      "age": "6 Dec",
-      "dot": "info"
-    },
-    {
       "title": "The Park Hyatt Brand Looks to Lisbon for its Next Iconic Address - Hyatt Newsroom",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DUDh3cGxvYXR5V2NvVlZRYUg2Zmg1RHFYVjVnOWNaZzhVaTJFUDVQejJmODJRR1JvQm5wMnBpQmEtODBQNDdaamoxc2t1cTUzY18xYQ?oc=5",
       "source": "Google News",
@@ -277,10 +271,10 @@
   ],
   "airline": [
     {
-      "title": "Aegean reduces Ljubljana operations in 2027 - EX-YU Aviation News",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUNJRXZQMUxucjhSZ1hCLVVRZ0kzX2M1R3F5Q1FJcDhQV3Rlbi1GOG4xXzhXWWpITFozVFcwcjg0TEhBcnZoemx5cGtOV01NbFN3b0NncFpWVmxwQUlnTXhVNFh5R1p1VWp2bEVCSEQ2UmRrdmgyUm12REdyenlCLVd1Y25WbEE?oc=5",
+      "title": "Montego Bay Airport Opens a Second Road Before Holiday Rush - deeparrival.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGlaY3JiZUwzcjhxYmlFSjB6RlZhbjdmcGp6Mkc1YlROWV94YVd3UWRTLXBkZlp0dHBteUY4cXRZdU9Sb2RvUjZENDM1V3ZmUzNfRnRHcjFQY3R4dTVBZEphdG1oMHcxeElUTnRTdC1nVE9IdGJUM0hrX1V3cWpudE93LU9Ic0lsam56QVpmZms2LXUtclJr?oc=5",
       "source": "Google News",
-      "age": "7 Dec",
+      "age": "yesterday",
       "dot": "info"
     },
     {
@@ -296,83 +290,55 @@
       "source": "Google News",
       "age": "7 Dec",
       "dot": "info"
-    },
-    {
-      "title": "Fly748 increases Nairobi–Mombasa flights ahead of festive season - Citizen Digital",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLW9obG01M2hTWFh4LWVGa01JVUtEV3FfaF80dVR4blkycG1pRXNnclozZS15RVNwemo4ZWJON1U1a3Nfcm1lMDdjZ0lnMHJqRmpGeXNkM0E0SERsUDIzdmFhMG5ZQXp2LXdaQ2lESWtpZTZld0Q4bHQ1Qjhkc3F2NC16eWtsZEo1WnM4WEFWYlpZRmh2MDRySzJlNTF6S1pmRk8temc5aw?oc=5",
-      "source": "Google News",
-      "age": "4 Dec",
-      "dot": "info"
     }
   ],
   "operators": [
     {
-      "title": "Expedia Coupons & Promo Codes: Up to 75% Off in December 2026 - Condé Nast Traveler",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9INXNvaEVPNjlINDVvenROemFNRDlhOXlkWFdDWWRWQnBpSWJjZi1QNXhRN2FwSzZ6c1dlRGZrTW5QYXdGTVlwRUJKYm1nMmJEV0RMcm5wVDJvejg?oc=5",
+      "title": "Best Expedia Promo Codes: Up to 40% Off - WIRED",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mc2x0RGV3MnlXVDN3ZTBvdGRKR3RJOFhkU1IyOVQ0WGxTZ1RzbzJCU0R5M21kRkw4dEJERmNBRzhFazl0SU41bEdkdzRrYWtial9Va3RR?oc=5",
       "source": "OTA",
-      "age": "yesterday",
+      "age": "9 Dec",
       "dot": "info"
     }
   ],
   "macro": [
     {
+      "title": "Travel agents upbeat about peaks despite consumer spending downturn - Travel Weekly - Home",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZTBDYzdSOU1nTHVPMTNyWG5CU2I4NDFVVnhtOTc1OVBVdllDb3VKYlg5WF9YZkZ1YW56TWxsT0I1TF9ZcUE1SDZCb2tLWGE2dlBXNi04dEFVc2FZOGZLSUxLRTJjdXJESUxoOGkwbE9kRUNNNmYwTVZOR0tHWFlGcEdsQnlyUXYteUNvSHp0Ymc4OEUxN05HRkI4OXVya1At?oc=5",
+      "source": "CSO Ireland",
+      "age": "14h ago",
+      "dot": "info"
+    },
+    {
       "title": "UK Mortgage Interest Costs Double Since 2022 as Homeowners Face Affordability Paradox - FF News",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFZEQzR4ZGZ5QlVlTUdoMEk5RldfeC00ZWFTYlRhbjdFcTVETVBIemJESlFoeXBhdm51TUxPclVBdnlRbXdWUWFYSnNyTnR4czNkV01WQzd3bUtzeVFYWlQ1VjZaaXBUYjVpWEY3UHZIalpBVmlTemhKYWpGWUkydW5CUmI5VnByYXlYcFViWVZIWE1teHBZcjJQTmR3YWgw?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "8 Dec",
       "dot": "info"
     },
     {
-      "title": "Mallorca home to two of the “most international” towns and villages in Spain - Majorca Daily Bulletin",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU3FSWDhUTVBMOEJzZDh5cHYwSlJMZTRuWTV6cjZaWE10NEwzX0VGbE1hRTlGN3NUa0J3Y2QzQ193RTFnRWJqZjYyekd0cDRHVlBuMS1tY0IyOG5FUG5SZkxTd0pKckVZVl9EMDByWmN1REJpaGQySlZPcUFGMDhjNFJKTmNYSXBZM3dyMFczaHFDSDg0aDNrNjA5bmVUUzdDSUd4bmFoOXhFS25YVjZ1U3ZOWU1lSkF0Y051WExPNzVNaE1faGdpUjNIalBLRnZJWHfSAdIBQVVfeXFMT3c2YUdxeTZOSjkxbF9qZHoxR0xoUzZFSVNFUEVobzFEN0dZcWlwMWhLOXM0OWE4eDZsVjE2SFVQRG4wcUZCYzZxaV9HMFZvVS1RVDRYT3F4NG5zbC1VRUY2RFRSdGtjNEt3VkIzWGowNkZldmJLYUxic00wanRacTVBVjRFQW01d09SNXJWUDRkUnE2dHpmMFExb2RVMWMzREc1VnNwbk55ZUdrYnQ3NWNfUnJKTVVielc4RnVwUmdkS3FxS2p0SnlZZDhOcG1oNU1B?oc=5",
-      "source": "Google News",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "Travel ‘ahead of other non-essential spending’ for 35% of people, study shows - Travel Weekly - Home",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalZSSnJSLU5DVkEtVkVFeVRDZHBwUS02QmhMaXVFY1lsRnNiT0UwX3NmbU9kanFnQ3NmMGVoMndJcnVRRExKQlVjTkdRUXY0TVZnazcyUFg4SWNvVXNjb2NXSDBCd1lKZ0J5cEw5ZVJZNXQ3MndrbW4xcVpyUTQ1NEtTaDdtUXdoSkVYNUVlZksxRktKaWw2c0E5cV9BT1V0VXhQYVBWZDA?oc=5",
+      "title": "Black Friday fails to lift travel sales, latest Barclays data reveals - Travel Weekly - Home",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ1hxeHVvR1o1U0xxdEdmcEI5T2piNTFCNHp1SkRzNzY0cEVDQVA5UVJodkRKNUMxeWkyMVR0OU8zc0djTXZCNmZwVTNqLVhJekZNZEZvbTM1ZWJ6bkNmcjY2dHNTWmU2c01HLVJ3b2JiX1I0Rm10TFVadGQxNTEwd2haSnZlX2FWLS0tUUxrVHkteFFzbXI3YnVvUkczQ3Rf?oc=5",
       "source": "CSO Ireland",
-      "age": "4 Dec",
+      "age": "8 Dec",
       "dot": "info"
     }
   ],
   "events": [
     {
-      "title": "World Cup: A Curse or a Blessing? - Columbia Political Review",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDekNJdldjbW1iOHhuQ21ZT3cyc1lGcGEzTTd5TjhCemwxT0UxVWVRdW9zc1NQdWU5eDBxNWxZbmRGVGdlWXEteXR6REdhOC1rbWxxNUw1dDBjYzdLTmhrOUpVVHg3UlgwZWZhY2l5QVJyMWthRzV6b29JcE9JLUU?oc=5",
+      "title": "Ghana Jamaica Homecoming Festival earmarked for 2027 return following landmark Accra debut - Ghana Music",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMTdkOXJpbDBIc2swclNqbEptREVmank0MDctSEF4R19yWWdHeVNyb2E2Ym9zck9TdWxTUTdrc3BKTDVwSG9sUE9mRHp1X1VqSVNCb2E5NUtrTVZLTkJickR4bm9wSHRaRl9lRFptMUJOU0JoUmhYLXU3aFRocVMyTWJYbEtmRVdqYjRpdGlTXzJCOU1QdTdlSXg3aFhZZzhVRDN6OVAxaUlqMXNYUXJZRGRwYV9UMGpmOWVyU2cxS01rQXg5a3lMWkhR?oc=5",
       "source": "Google News",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "Calendar of long-distance triathlons in Spain (2026) - Triatlón Noticias",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZjNPaVFaWVNTZGFKMkw1cFdaQlRHRWlIUGFJUTRIOGpJM2h5eXhOWjBUZTZ2dmZvaEliN2YzNkVlaXhFQVRQRkxMNGhjd0NDNHRxaS0zNkhVMlVzMGhNNUdibXc1LUdUZVczelhDUWlfZzZHeUpsWnYxUjE5SnAzXzJFNkFrNGJ0Ylh4NUh6Q2dabVNXbHc?oc=5",
-      "source": "Google News",
-      "age": "6 Dec",
+      "age": "9 Dec",
       "dot": "info"
     }
   ],
   "weather": [
     {
-      "title": "Kenya: Nyandarua Calls for Integrated Climate Financing under FLLoCA - scienceafrica.co.ke",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbHlWeVJlVElSckdiZmIzT2VvRm1MbWFDeG83X08tNmE4VVVscXAydGJod05YbEptdHlUbEtJcUJ5elhFRGkwbDdNRnlEcFp5ZUxUWllWYWZTQUZyVEJfd3d6Nl9RQXVXamZTSDVqbXlaWTBuX3RJN2dYM1hyZEJLZW0tRDZoMHNrWXoxM3NDdWVFak9CZ0hGTXFTQVdwNmFHbm5j?oc=5",
-      "source": "Google News",
-      "age": "7h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Kenya News Agency - KNA. . Jacky Muthoni, a beneficiary of a climate-smart agriculture initiative implemented by Habitat for Humanity Kenya, says training in sustainable livelihoods and improved access to water has enabled her family to diversify its farming activities, improve f",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMXF3MXlhaUFQVkJWZ2VRYjNKTzM1eV94ekEyelBtVkQ0WVN1aDBSYzlxcmpwRHRIYk52aXZkTEU2X1F5YXowZ2dSOTlGUFdTTmhnVF9pdXhSOWhEMk1vMER5M19jVDBaMUxlMTVyTzRlTmluaXdwZkR4NUREZUh2RHZKYWZKVHNWRWlOblBqLW43dGJQYk5sN2RDazNXUDFsRDhOM3JmS2QxTl9mVGZPRXdsVWpJT19EdGo0RzVOQjJHZXQtanhSNXRDRVU3TC1zSkRtVkJwc2VNOHFGOC1Z?oc=5",
+      "title": "Kenya’s West Pokot Pays Twice for Climate Change - Talk Africa",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMFpnbFFFQVJTY0FjWi1mZzdhWU9PbmxadDMwSFBGNGNiYkZJNHFWZWJ2MGVmUnZ4anhWS3NwZkREdk1yakhDaGZHcDZoZnlmb1ZPWkJVX1VfWE15V2ktQ2dqOHpqZkJScE13SE1kZTZJbE9aQTIxUnVjRDdLZk1rb3Rhbw?oc=5",
       "source": "Google News",
       "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "El Niño to last into 2027: What World Meteorological Organization says Kenyans should expect - People Daily",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVFlUU3NDTE1UWXRNS3JoSzg5bHVlY3VIdkkxMFN0VWU1dU51YVpaT1E3QWs4b0lyRmRrNXZZMzhVaTEwT0pyMXJzZkJCd2l2bzB5TmNHTXpYSTBnaVlGbHNVaGlCYUZBUlZmWS1neUd4Sk5HS2ZockpHRzVJSGNqMkpHakFRa0hEbFJjcWtIYkczb0VtODRfYnpaUTk0NmZCSHhOZmtHM2lOdjg3TGozX3dyckRfOEZVV2NxMUlHWHlwQQ?oc=5",
-      "source": "Google News",
-      "age": "7 Dec",
       "dot": "info"
     }
   ],
