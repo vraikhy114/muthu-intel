@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-15T01:06:00.037304",
-  "date_label": "Tuesday 15 December 2026",
+  "generated": "2026-12-16T02:12:45.897708",
+  "date_label": "Wednesday 16 December 2026",
   "filter_days": 7,
   "summary": {
-    "total_stories": 46,
+    "total_stories": 54,
     "muthu_mentions": 0,
     "competitor_changes": 0,
     "new_routes": 5,
@@ -13,13 +13,13 @@
   "currency": [
     {
       "pair": "GBP / EUR",
-      "val": "1.197",
+      "val": "1.195",
       "delta": "unchanged",
       "dir": "flat"
     },
     {
       "pair": "GBP / USD",
-      "val": "1.287",
+      "val": "1.282",
       "delta": "unchanged",
       "dir": "flat"
     },
@@ -33,21 +33,28 @@
   "trends": [
     {
       "dest": "Algarve holidays",
-      "articles_24h": 0,
-      "bar": 0,
-      "articles": []
-    },
-    {
-      "dest": "Tenerife all-inclusive",
       "articles_24h": 2,
       "bar": 24,
       "articles": [
         {
-          "title": "Air Canada: New Destinations and Flight Schedule 2026-2027 - Milesopedia",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGUydUY0ZkJVLVFETjlISVhPSE9rVE1yV20yRC1xQ3RhVmgwXzhjWENRdlhZU1l4dC1IbmIzQWFkbFNwckItWW1zRlpBUTM2bkMzRXNXbVA5NXpJVXRrQkI0RTV2MWRNZElrVWxYWlQ4bkdFcTdtVTBCUC1iY3p0ZWR3R1pFcERGRmIw?oc=5",
-          "age": "8 Dec",
-          "_ts": 1796734800.0
+          "title": "Portugal tourism hits new records on resilient international demand - https://www.thetraveler.org/",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWlYOVluQWJjYjhaUnQtQllYMlh6TjdvUXVqNHFsQVBMOEZUVzk4SEN3dkZuYWMwZHBYdERWVl9tOXhwT0RXVEtEcnpWWWZQVlRjU2E2MTM3N1hWRFo0QkZ1aEdSTVZQUEFzYk05UEVPY19hbXVHcWdwdDNXQjljNUp6TXkyMnlQMVc3MXpjckVMc3JEbUNFVzBkb3E?oc=5",
+          "age": "4h ago",
+          "_ts": 1797369741.0
         },
+        {
+          "title": "Portugal Reports Tourism Growth As International Travel Demand Strengthens - Travel And Tour World",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTF9WdTFWWTRRdDdMOU1xNE9Pc3pGRDBlX3J0eTMzaUwxZVU3cXJzcnBaNFJ1cHRyVFNmZVRxNVJ4NFJ4UHJZTUhBdGlvVVYzZVBTVDVNYmhicEVHZGJKQ3huaWJEaFhmYzh6aWxscEVvVkdzeWRCTkYtd2hNdWFTU2ttMHBFQUQ3dDctNjlUdEFuMThKZk5wTEpfLUg0bVNNVzI3SVEyTXJyakd2c2xzUUJZNm1lQ2MtYTRyRWhoN2s?oc=5",
+          "age": "yesterday",
+          "_ts": 1797289396.0
+        }
+      ]
+    },
+    {
+      "dest": "Tenerife all-inclusive",
+      "articles_24h": 1,
+      "bar": 12,
+      "articles": [
         {
           "title": "On the Beach Discount Codes for December 2026 - The Independent",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc3FneDRhY2hlSDAzb19heHZ2NlNEbzZMbTZJRGR6S19xZ3Y3R1Ztb0hKR3lrSHdqYTlLaXRvSjlCX01Sb0NlNlU4RkRva0xWOGVJT0VlOTNMMFBkbV9ETE54UnBuYzB6RVpJV3EzTXdlQm84MG0tdXZjcHdWYkJnNldn?oc=5",
@@ -58,14 +65,20 @@
     },
     {
       "dest": "Kenya safari",
-      "articles_24h": 1,
-      "bar": 12,
+      "articles_24h": 2,
+      "bar": 24,
       "articles": [
         {
-          "title": "Kenya Railways buys five locomotives for passenger services - 5050 Markets Kenya",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CUFYxQ0tpX1JFbHlNb2U2Yl8tNkJjdy04ZlFvZjk2NEVtbWhrV293aWI4ckpHdVlqMUpWbnlBa1FtN19Eb3NPTmZOa1YzLVlEMzE4NFNiVGxZUEdWLWFXUW81bk84U2FiMnhHRU9ya1FEODZFSGxz?oc=5",
-          "age": "11 Dec",
-          "_ts": 1797024727.0
+          "title": "Domestic tourists in Kenya look North as demand grows beyond Coast and Safari - HapaKenya -",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGFGaVdtQ09mOUpfVG14ZTB6NmJBQllHZmozVjFSbVg5cXcyaUppcV9lOUlTVmNUZFM4cTkwM0pEclItVmVNWXpYbzU5cDVwc1VtSkxudS1wVXF0TEJ6S25SSkZfNWpud2pQZThBRG9jeWR6WFA5U0JQY1RIN3JEVFFiZ2VHUHduR3Ztd3paaWl2YWdVby1xczZOUUc0a0lqN0JpcXpEUlc5d1lYcTRoWg?oc=5",
+          "age": "12h ago",
+          "_ts": 1797342101.0
+        },
+        {
+          "title": "Safari operators push back on proposed Kruger rules - Tourism Update",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLUhYcDJhdy1TZl9JSjgxZ1BNOHFTNXF1dTlEMjBZYUNlbmpiVi1yVmNMWlFPVllSNjZLVVVnR09yNzIwMVJucmRjLTFBZkFmSHd2LTJndFZXakotX0lMOGdQV0VOd01CaUJhTWQ5MjFla0ZneHE0dkU0R3BqOVNHdkVkZTRSRzFWYzhra19n?oc=5",
+          "age": "10 Dec",
+          "_ts": 1796914391.0
         }
       ]
     },
@@ -90,81 +103,88 @@
     },
     {
       "dest": "Jamaica all-inclusive",
-      "articles_24h": 0,
-      "bar": 0,
-      "articles": []
+      "articles_24h": 1,
+      "bar": 12,
+      "articles": [
+        {
+          "title": "The 14 Best All-Inclusive Resorts For Families - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeXFOaEFGazdSZEdDWWd0OFh1T2ZiTTdkMkpjN0tOM2hNVmRXLVJQMGtkS2hmZ0VtLXhkTlpHYnlUZEJybUx6d1Ntd1NsMHBNR2FOV2xEblU5d1dYWUZaUXZiRGQ2Ym8wODIzMHhFLXQ0M0Z1cm9xMEhqQkowNlUzNFpJbWtkSFB4cGNPWTFNenhXZVBIWm1ZeGhhUExZRDA0Rmc?oc=5",
+          "age": "13h ago",
+          "_ts": 1797337253.0
+        }
+      ]
     }
   ],
   "muthu": [],
   "industry": [
     {
-      "title": "Canberra Records 12.1% Decline in International Visitor Arrivals in June 2026 Year on Year",
-      "link": "https://www.travelandtourworld.com/news/article/canberra-records-12-1-decline-in-international-visitor-arrivals-in-june-2026-year-on-year/",
-      "source": "Travel & Tour World",
-      "age": "20m ago",
-      "dot": "info"
-    },
-    {
-      "title": "China Emerges as a Key Focus for American Tourism Boards Seeking International Growth",
-      "link": "https://www.travelandtourworld.com/news/article/china-emerges-as-a-key-focus-for-american-tourism-boards-seeking-international-growth/",
-      "source": "Travel & Tour World",
-      "age": "30m ago",
-      "dot": "info"
-    },
-    {
-      "title": "Canada Invests Over $9 Million in Clean Fuels and Carbon Management in Quebec",
-      "link": "https://www.travelandtourworld.com/news/article/canada-invests-over-9-million-in-clean-fuels-and-carbon-management-in-quebec/",
-      "source": "Travel & Tour World",
-      "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Canada Invests $67 Million in Music Sector to Support Cultural Tourism",
-      "link": "https://www.travelandtourworld.com/news/article/canada-invests-67-million-in-music-sector-to-support-cultural-tourism/",
-      "source": "Travel & Tour World",
-      "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Five Global Travel Trade Events Shape Aviation, Hospitality and MICE in This Week",
-      "link": "https://www.travelandtourworld.com/news/article/five-global-travel-trade-events-shape-aviation-hospitality-and-mice-in-this-week/",
-      "source": "Travel & Tour World",
-      "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Canada Invests Over $89 Million in Clean Fuels Projects Across Ontario",
-      "link": "https://www.travelandtourworld.com/news/article/canada-invests-over-89-million-in-clean-fuels-projects-across-ontario/",
-      "source": "Travel & Tour World",
-      "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Portugal Reports Tourism Growth As International Travel Demand Strengthens",
-      "link": "https://www.travelandtourworld.com/news/article/portugal-reports-tourism-growth-as-international-travel-demand-strengthens/",
-      "source": "Travel & Tour World",
-      "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Japan Expands Luxury Travel With Regional Tourism Experiences",
-      "link": "https://www.travelandtourworld.com/news/article/japan-expands-luxury-travel-with-regional-tourism-experiences/",
-      "source": "Travel & Tour World",
-      "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Instinct Adds Booking.com and Expedia So Users Can Book Hotels by Text",
-      "link": "https://skift.com/2026/12/14/instinct-adds-booking-com-and-expedia-so-users-can-book-hotels-by-text/",
-      "source": "Skift",
-      "age": "3h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Canary Transformed the Guest Journey at Gila River Resorts & Casinos—Here's How",
-      "link": "https://www.hospitalitynet.org/casestudy/4135993/canary-transformed-the-guest-journey-at-gila-river-resorts-casinosheres-how",
+      "title": "GCSTIMES Announces Verification of Carbon Footprint for Three Hotel Key Card Collections",
+      "link": "https://www.hospitalitynet.org/news/4136100/gcstimes-announces-verification-of-carbon-footprint-for-three-hotel-key-card-collections",
       "source": "HospitalityNet",
-      "age": "5h ago",
+      "age": "6m ago",
+      "dot": "info"
+    },
+    {
+      "title": "Why Mexico’s Naviva Is Offering Luxury Travellers a Taste of Home",
+      "link": "https://www.travelandtourworld.com/news/article/luxury-travel-in-mexico-naviva-memory-table/",
+      "source": "Travel & Tour World",
+      "age": "55m ago",
+      "dot": "info"
+    },
+    {
+      "title": "Vietnam Welcomes New Marriott Resort With Cultural Experiences in Hoi An",
+      "link": "https://www.travelandtourworld.com/news/article/vietnam-welcomes-new-marriott-resort-with-cultural-experiences-in-hoi-an/",
+      "source": "Travel & Tour World",
+      "age": "1h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Japan Targets High-Spending Travellers With Exclusive Retreats and Cultural Escapes",
+      "link": "https://www.travelandtourworld.com/news/article/japan-targets-high-spending-travellers-with-exclusive-retreats-and-cultural-escapes/",
+      "source": "Travel & Tour World",
+      "age": "1h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Preserving Nukuleka: Tonga Weighs Tourism Growth at Polynesia’s Ancient Birthplace",
+      "link": "https://www.travelandtourworld.com/news/article/preserving-nukuleka-tonga-weighs-tourism-growth-at-polynesias-ancient-birthplace/",
+      "source": "Travel & Tour World",
+      "age": "1h ago",
+      "dot": "info"
+    },
+    {
+      "title": "IndiGo Disruptions: Special Trains Connect Delhi, Mumbai, Bengaluru and Patna Until Dec 18",
+      "link": "https://www.travelandtourworld.com/news/article/indigo-disruptions-special-trains-connect-delhi-mumbai-bengaluru-and-patna-until-dec-18/",
+      "source": "Travel & Tour World",
+      "age": "1h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Hawaii Reflects The Growing Tourism Shift With Budget Holidays In 2026",
+      "link": "https://www.travelandtourworld.com/news/article/hawaii-reflects-the-growing-tourism-shift-with-budget-holidays-in-2026/",
+      "source": "Travel & Tour World",
+      "age": "1h ago",
+      "dot": "info"
+    },
+    {
+      "title": "JFK Airport Tail Collision Prompts Rebooking for El Al and Endeavor Air Travellers",
+      "link": "https://www.travelandtourworld.com/news/article/jfk-airport-tail-collision-prompts-rebooking-for-el-al-and-endeavor-air-travellers/",
+      "source": "Travel & Tour World",
+      "age": "1h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Visa Rules and Border Screenings Updated for Russian Travellers Entering Europe",
+      "link": "https://www.travelandtourworld.com/news/article/visa-rules-and-border-screenings-updated-for-russian-travellers-entering-europe/",
+      "source": "Travel & Tour World",
+      "age": "1h ago",
+      "dot": "info"
+    },
+    {
+      "title": "HVS Europe Hotel Transactions Bulletin Week Ending 11 December 2026 - Hotel News Resource",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vUWd6aTVNVlhkUEE2NHViZkg1WDQ0YjZ3dWF4TlpRcGhPTnNkWWpiandoNF85aF9iMlhmMjRyZ0hRZXdzV05kQTdKMjdlV0c2bVpzR0JrelJpYS12NUhmXzNR?oc=5",
+      "source": "Google News",
+      "age": "6h ago",
       "dot": "info"
     }
   ],
@@ -207,10 +227,38 @@
   ],
   "tourism": [
     {
-      "title": "African Tourist Arrivals to Zanzibar Surge 58% as Regional Travel Market Expands - Uchumi360",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MczRyYVVaUFpyMU9kRTBNdlJRaUVZbkhVU0piQzJ6VHFOellCRmt6ZEt1UXRLaEd5RXdnbW1JbTBMc2RvSEdsT19ESkd5OHFjbWdxd3RtajQ4d2pTOC1DZUstcmhEM1NyZzM0Nmp5WWRWcWs3dUxRMENmSnlCNW8?oc=5",
-      "source": "KTB",
-      "age": "10 Dec",
+      "title": "News | Formula 1 revved up hotel performance in 2026 race markets - CoStar",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYW81TVFQcFVQSzFjdWR6am91dkdGaHJmU3Bpd3dIUERwRXQyaGRVOXJ1MTdJd2p4R2NEVFkyOG9Ra1FFaHo2Mjd4OEtLajNhWTVrR1lQdDQ5UDhCWHpfbVduNEhrd0kxX253aGlqX1ozVi0tSE42YTUxRGVoS1M4R2s5OG03OTUzWTlTZlQwdlVFTlhhRnNNcW1odVJJLUM4?oc=5",
+      "source": "Google News",
+      "age": "11h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Road deaths rise sharply in the Highlands as 21 people killed in a year - ScottishNews.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZU9FSU1FeTBuLUdCQVp0ZmgzSnJOd2U1UWEtRVYxZkpFTmFFcXNHMFA0SUowWE1PdjVzeEFVZ3ZsVUpkellpSWhPQTlTbVl1ZXpQUnNrTFhiYXZuZXJGOXlXeU4zWGhiTGZvSjMyTV91OG9EYzFmUGtZdHV5MlNFWVhBdkdIaVpPTTFrUGdERXJHVGYxQkkyWExaQmFxNXRiSC10cUd3Ykc3NTNXSHc?oc=5",
+      "source": "VisitScotland",
+      "age": "11h ago",
+      "dot": "info"
+    },
+    {
+      "title": "RateHawk reveals top family travel destinations as bookings rise 22% - Travel Daily News International",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUGtPQjNyOXQwc0RqaTlwb05aWXd0Wl9IRWRkT2xEUXUxYWFiM09FbWtEUjUwR2FUb25tVGhrMzVOb3NXZHNzVUxOTVd3QmhMQV9Pc2tGSm5ObExQSVMtaktLTUVWbnRwMXJLbDVQYTN0R2k1TkY2YXdhNGZzalJPWDhtUnBiZmZCRXBtRXhHTzRiSXRYcFE?oc=5",
+      "source": "Google News",
+      "age": "18h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Porto is driving nearly three-quarters of Portugal's airport growth as Lisbon's passenger traffic nearly stalls - Latin Times",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamItWkpSODZiVmdkRVI0MUg3X2E3d3hPemFWVkcyTlJENEFCVTUxbDVOWFp5TnM1UTdnVFVmQm1EYXR5SGxxYmpOOTQ0Z19OZnFMR0toOVUxZlNLb1M2ZHN6aVRTSUNfcnctRWxBQlFiYUp3U04yOS1LVWJIemtBVnNB?oc=5",
+      "source": "Google News",
+      "age": "23h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Women's World Cup 2027 Power Rankings: Alarm bells ring for USWNT after Jamaica defeat but group stage draw doesn't punish Emma Hayes' side too much - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUHByTU85X0NiTUUzalJIN083UWFPYnhscl9fay1YLVVuY2pNbzRSbndLd1RKN2FNdUdxYkpDa29fMlBudnd4a1hZd1RaOXo5aC1GcGpZb0JNSWwtWWJqbFM4dnhoanU2S0ZxcEpWbjRBeXZQdjhNSlEtXzlxd2NLSzdKLXk0R3JtNlk2MnQ5UFVfZWpnTndnQg?oc=5",
+      "source": "Google News",
+      "age": "13 Dec",
       "dot": "info"
     },
     {
@@ -226,14 +274,14 @@
       "title": "easyJet and Ryanair Strikes in Portugal: Dates, Affected Airports and Passenger Rights - FTN news",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNckJucm1XSnExTGpVaXY5YmxzdXRIcXZCdWpCZUQ4T3BhYzNOemdUOTFxOVZzelVWOWRvWEYwY2g0WUdKRnFfYWNEd29FS3RGNlZKYkd4MGhzSk01SkxCbndZMnlsRFlxLUwtVDdNbmhBbU5IendldlcxMUZMZHBFblRqNHEzaF9DXzNhd3ZTcFZyX19RZ0NaT0pMeEZxMVNIeFFkckRvSEwweS1wUnRzNFNyVWQ2Zno2TUYyazVFYlBlc0lm?oc=5",
       "source": "Google News",
-      "age": "4h ago",
+      "age": "yesterday",
       "dot": "info"
     },
     {
       "title": "Dalaman Airport Guide: Gateway to the Turquoise Coast - The Aviation Hub",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TeG1HVVFHemViTERVSlVkN0pwYXRTblZ4YmFTMlE1Nnc0OEpNMVJYLWNLLXNGWUJpSm5HTEtRWEVwNnZ3aU9YVkNEOEp6cDhLWHpaNVJNbnJlcUsxVjRhTA?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "13 Dec",
       "dot": "info"
     },
     {
@@ -269,24 +317,17 @@
   ],
   "macro": [
     {
+      "title": "Christmas inflation 2026: Gifts up 4.3%, holiday travel up 21% - AOL.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQy1pdjUtQ29zZUUzdEVZd3o2YXJRZWdqdV9FUEpoZUQxWU00TXZRd09fYlR5U3FMd1RmTGJrRm9UbHAzQkYtNlphdzZBa2dHM1huX3dVTWx6cldNTGtkR3BwcnFLQW5Scm5XbU1JNm1ENXJkQlVvSDZUVXZsTlJsOG5lRlU?oc=5",
+      "source": "ONS",
+      "age": "yesterday",
+      "dot": "info"
+    },
+    {
       "title": "Homeowners brace for a Christmas rate hike that will drive up mortgage costs as Bank of England plays Grinch - This is Money",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUkFoSm5pckJ3ZzB4X3NIU2NiZ1RxaXFVVGhncE84aUp3SHFxTTFVbjI2Q3B0MVB6NTVQbmtsdFR6Z2QxWC13MnhuSmIxSlN3NTZtY01DaGFtLUFoaUZxaVRDcmFYaUItSk1kdTdCcm1kd0l4elJIbkQ0czZQb3N3dXdENDhTckRoWGMzc2N3VHpEdnA1T1lUdkdHUW1xbm92SUtjRk9XVTVYbXJ4Ym1xanhyek1mMER5Y3hIaEpEX2VHZmRnb1l1ejVBWEhGYVRvNzBHRGVTLXVKbnB4NWhyd0xVYw?oc=5",
       "source": "Google News",
-      "age": "13h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Travel agents upbeat about peaks despite consumer spending downturn - Travel Weekly - Home",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZTBDYzdSOU1nTHVPMTNyWG5CU2I4NDFVVnhtOTc1OVBVdllDb3VKYlg5WF9YZkZ1YW56TWxsT0I1TF9ZcUE1SDZCb2tLWGE2dlBXNi04dEFVc2FZOGZLSUxLRTJjdXJESUxoOGkwbE9kRUNNNmYwTVZOR0tHWFlGcEdsQnlyUXYteUNvSHp0Ymc4OEUxN05HRkI4OXVya1At?oc=5",
-      "source": "CSO Ireland",
-      "age": "11 Dec",
-      "dot": "info"
-    },
-    {
-      "title": "UK Mortgage Interest Costs Double Since 2022 as Homeowners Face Affordability Paradox - FF News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFZEQzR4ZGZ5QlVlTUdoMEk5RldfeC00ZWFTYlRhbjdFcTVETVBIemJESlFoeXBhdm51TUxPclVBdnlRbXdWUWFYSnNyTnR4czNkV01WQzd3bUtzeVFYWlQ1VjZaaXBUYjVpWEY3UHZIalpBVmlTemhKYWpGWUkydW5CUmI5VnByYXlYcFViWVZIWE1teHBZcjJQTmR3YWgw?oc=5",
-      "source": "Google News",
-      "age": "8 Dec",
+      "age": "yesterday",
       "dot": "info"
     }
   ],
