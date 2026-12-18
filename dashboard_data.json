@@ -1,52 +1,52 @@
 {
-  "generated": "2026-12-16T17:01:12.918124",
-  "date_label": "Wednesday 16 December 2026",
+  "generated": "2026-12-18T12:20:13.998851",
+  "date_label": "Friday 18 December 2026",
   "filter_days": 7,
   "summary": {
-    "total_stories": 51,
+    "total_stories": 59,
     "muthu_mentions": 0,
     "competitor_changes": 0,
-    "new_routes": 6,
-    "events": 1,
+    "new_routes": 3,
+    "events": 0,
     "weather_alerts": 0
   },
   "currency": [
     {
       "pair": "GBP / EUR",
-      "val": "1.192",
-      "delta": "-0.003",
-      "dir": "down"
+      "val": "1.193",
+      "delta": "unchanged",
+      "dir": "flat"
     },
     {
       "pair": "GBP / USD",
-      "val": "1.276",
-      "delta": "-0.006",
-      "dir": "down"
+      "val": "1.277",
+      "delta": "unchanged",
+      "dir": "flat"
     },
     {
       "pair": "EUR / KES",
-      "val": "n/a",
-      "delta": "",
+      "val": "0.0",
+      "delta": "live",
       "dir": "flat"
     }
   ],
   "trends": [
     {
       "dest": "Algarve holidays",
-      "articles_24h": 3,
-      "bar": 36,
+      "articles_24h": 2,
+      "bar": 24,
       "articles": [
-        {
-          "title": "Faro Airport connectivity faces winter demand challenges - Travel Daily News International",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWE43QmdsTXplX3FwT1k3TUx1NUItaU5zM0p1amJQNG43WHRpMWlNR1NCSGNVMElEZ2N4NGJvMlRseVEzWjJIQWVaYWtDQ2FBMjdPLTZnT3lqbWFTRDZvdi05dnNJdzVzalJNLXhIQ29UZzZ6UmJMMEZjcEZRR1NNai1XclRjVG8tcXA4VU9Oak9tOTlYWkVRRld4VWIzZ0JUV2R3RElVVV8?oc=5",
-          "age": "5h ago",
-          "_ts": 1797421145.0
-        },
         {
           "title": "Portugal tourism hits new records on resilient international demand - https://www.thetraveler.org/",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWlYOVluQWJjYjhaUnQtQllYMlh6TjdvUXVqNHFsQVBMOEZUVzk4SEN3dkZuYWMwZHBYdERWVl9tOXhwT0RXVEtEcnpWWWZQVlRjU2E2MTM3N1hWRFo0QkZ1aEdSTVZQUEFzYk05UEVPY19hbXVHcWdwdDNXQjljNUp6TXkyMnlQMVc3MXpjckVMc3JEbUNFVzBkb3E?oc=5",
-          "age": "19h ago",
+          "age": "15 Dec",
           "_ts": 1797369741.0
+        },
+        {
+          "title": "Portugal Reports Tourism Growth As International Travel Demand Strengthens - Travel And Tour World",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTF9WdTFWWTRRdDdMOU1xNE9Pc3pGRDBlX3J0eTMzaUwxZVU3cXJzcnBaNFJ1cHRyVFNmZVRxNVJ4NFJ4UHJZTUhBdGlvVVYzZVBTVDVNYmhicEVHZGJKQ3huaWJEaFhmYzh6aWxscEVvVkdzeWRCTkYtd2hNdWFTU2ttMHBFQUQ3dDctNjlUdEFuMThKZk5wTEpfLUg0bVNNVzI3SVEyTXJyakd2c2xzUUJZNm1lQ2MtYTRyRWhoN2s?oc=5",
+          "age": "14 Dec",
+          "_ts": 1797289396.0
         }
       ]
     },
@@ -56,24 +56,50 @@
       "bar": 12,
       "articles": [
         {
-          "title": "Where to Stay in Costa Adeje: Best Areas & Hotels - https://www.thetraveler.org/",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbzdCWGNZRk5pS2pFSTRiSjNvTWtGMi1CZXN1bVo4UXlPek1iQUMyMTh4WmQtQU4wZVZmblE1YUdRS0NldV90aDZ3QmdhZFEzMmhqbmNJR1BlYTY0MnVMcTNIREtvekFNMEoyN0hpVm9Remk2TGtxUnN5Z3RORkY2OQ?oc=5",
-          "age": "12 Dec",
-          "_ts": 1797073252.0
+          "title": "On the Beach Discount Codes for December 2026 - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc3FneDRhY2hlSDAzb19heHZ2NlNEbzZMbTZJRGR6S19xZ3Y3R1Ztb0hKR3lrSHdqYTlLaXRvSjlCX01Sb0NlNlU4RkRva0xWOGVJT0VlOTNMMFBkbV9ETE54UnBuYzB6RVpJV3EzTXdlQm84MG0tdXZjcHdWYkJnNldn?oc=5",
+          "age": "14 Dec",
+          "_ts": 1797245867.0
         }
       ]
     },
     {
       "dest": "Kenya safari",
-      "articles_24h": 0,
-      "bar": 0,
-      "articles": []
+      "articles_24h": 3,
+      "bar": 36,
+      "articles": [
+        {
+          "title": "Domestic tourists in Kenya look North as demand grows beyond Coast and Safari - HapaKenya -",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGFGaVdtQ09mOUpfVG14ZTB6NmJBQllHZmozVjFSbVg5cXcyaUppcV9lOUlTVmNUZFM4cTkwM0pEclItVmVNWXpYbzU5cDVwc1VtSkxudS1wVXF0TEJ6S25SSkZfNWpud2pQZThBRG9jeWR6WFA5U0JQY1RIN3JEVFFiZ2VHUHduR3Ztd3paaWl2YWdVby1xczZOUUc0a0lqN0JpcXpEUlc5d1lYcTRoWg?oc=5",
+          "age": "15 Dec",
+          "_ts": 1797342101.0
+        },
+        {
+          "title": "Kenya Airways teams up with Booking.com to offer one-stop trip planning - HapaKenya -",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzd3VTFDNVVZYjlZMkVNaE1mZG5JdmJ5cWdnZHpjWmtoYlgxeDRXWlVtWDFGakNSUnBxcC1rN1dnUWRLemcyc0hsTXYzd3pLdlE0TjJyOTNpODlMN2FxS1BZNmNaNS1IMzlTal9XS1dhM1J0NkR1T1BKOUJjbHBHb1JkZ0hueWNDeEtEZTJyX0JveFJVeVpNMzd2SWFvaHRsSktpdDQ4OUs?oc=5",
+          "age": "15 Dec",
+          "_ts": 1797338747.0
+        }
+      ]
     },
     {
       "dest": "Scotland Highlands hotel",
-      "articles_24h": 0,
-      "bar": 0,
-      "articles": []
+      "articles_24h": 4,
+      "bar": 48,
+      "articles": [
+        {
+          "title": "Highland Coast Hotels and Nomadic Scotland launch winter 4×4 adventure on the NC500 - Larder Magazine",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMHA5VnZIdmpHNTZjblpLMFZocEdndkdRcFdtTG5VV0pmQXFIS3RPVUpNaTVJQU9QVmdVRGsxaExQc2h3RFJRdTFRUDZpWmNZcWJCQWFHYW1xeFBUUlgwVGxRaWl2VVVZTVlaT0wxc2t2RGt2RlF3OEwtb0YydUZBdEdfM1hMaC1kVTN3bXpESk9OT0EzTUM4cUZlZnVWUWljTzRaUW95VVRCdThw?oc=5",
+          "age": "19h ago",
+          "_ts": 1797526140.0
+        },
+        {
+          "title": "Industry News: Highland Coast Hotels gets into gear with new 4×4 adventure in Scotland’s far north - Scottish Tourism Alliance",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUxtOGdqeEw4UFI3QTFfSEMzSEVxSnNyWjJSc2lDYkk5S3JiTk9RMWNVeXR2MHU1M3RidVhQcjBKcG1rek5pX09odlVTRTQxMVQyX054eVlBQWVEbm9PYkFLR0x6djhtVEFDeTlGbkdEMEpCb2Y5RmwtUkhKZWhNczU2RDIzUW9iX0lISjJB?oc=5",
+          "age": "yesterday",
+          "_ts": 1797500968.0
+        }
+      ]
     },
     {
       "dest": "Cuba holidays",
@@ -83,81 +109,88 @@
     },
     {
       "dest": "Jamaica all-inclusive",
-      "articles_24h": 0,
-      "bar": 0,
-      "articles": []
+      "articles_24h": 1,
+      "bar": 12,
+      "articles": [
+        {
+          "title": "Holiday Safety: Mind, Body & Road Awareness| Jamaica Magazine 16.12.2026 - Jamaica Information Service",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTk84MlItdTlydjZ4ZHFSV1Y2cUlVNUVpb3NuRlRLV1dMRV9VeGRGYlZNV2ZSd3ZHaVpJY2dDZk5Bck55cWFMTjlsWXF2QXhMQ1ZHbFhseUotajJhS1dzWVVFZFZWeUlvQWFBYlVqYzloclZHVW5tQlQ0V2lVbVZ2NWJnaEUwTlkzQjRkclhsOXliUkJvMzZrVjBR?oc=5",
+          "age": "yesterday",
+          "_ts": 1797462795.0
+        }
+      ]
     }
   ],
   "muthu": [],
   "industry": [
     {
-      "title": "Hilton Is Growing Lifestyle Fast, but Taking NoMad Slow",
-      "link": "https://skift.com/2026/12/16/hilton-is-growing-lifestyle-fast-but-taking-nomad-slow/",
-      "source": "Skift",
-      "age": "36m ago",
+      "title": "Lanserhof Appoints Nathanja Römer as Global Marketing Director Ahead of Marbella Expansion",
+      "link": "https://www.travelandtourworld.com/news/article/lanserhof-appoints-nathanja-romer-as-global-marketing-director-ahead-of-marbella-expansion/",
+      "source": "Travel & Tour World",
+      "age": "13m ago",
       "dot": "info"
     },
     {
-      "title": "BirchStreet Partners with Workday to Unify Hospitality Finance and Property Operations",
-      "link": "https://www.hospitalitynet.org/news/4136122/birchstreet-partners-with-workday-to-unify-hospitality-finance-and-property-operations",
+      "title": "TOP INTERNATIONAL GmbH becomes a shareholder in VCH-Hotels Deutschland GmbH",
+      "link": "https://www.hospitalitynet.org/news/4136155/top-international-gmbh-becomes-a-shareholder-in-vch-hotels-deutschland-gmbh",
       "source": "HospitalityNet",
-      "age": "40m ago",
+      "age": "18m ago",
       "dot": "info"
     },
     {
-      "title": "IRIS ANNOUNCES A NEW INTEGRATION WITH THE TOAST PLATFORM",
-      "link": "https://www.hospitalitynet.org/news/4136120/iris-announces-a-new-integration-with-the-toast-platform",
+      "title": "Dazzler Select by Wyndham Expands into Canada, Targets 20+ Hotels Across North America by Year-End",
+      "link": "https://www.hospitalitynet.org/news/4136154/dazzler-select-by-wyndham-expands-into-canada-targets-20-hotels-across-north-america-by-year-end",
+      "source": "HospitalityNet",
+      "age": "21m ago",
+      "dot": "info"
+    },
+    {
+      "title": "GT Appoints Hussein Hammoud as Director of Food and Beverage in Grand Cayman",
+      "link": "https://www.travelandtourworld.com/news/article/gt-appoints-hussein-hammoud-as-director-of-food-and-beverage-in-grand-cayman/",
+      "source": "Travel & Tour World",
+      "age": "29m ago",
+      "dot": "info"
+    },
+    {
+      "title": "MGM Resorts Appoints Jason Asher as Executive Director of Beverage",
+      "link": "https://www.travelandtourworld.com/news/article/mgm-resorts-appoints-jason-asher-as-executive-director-of-beverage/",
+      "source": "Travel & Tour World",
+      "age": "41m ago",
+      "dot": "info"
+    },
+    {
+      "title": "MGM Resorts Appoints Derek Crow to Lead Cocktail Strategy at ARIA and Vdara Las Vegas",
+      "link": "https://www.travelandtourworld.com/news/article/mgm-resorts-appoints-derek-crow-to-lead-cocktail-strategy-at-aria-and-vdara-las-vegas/",
+      "source": "Travel & Tour World",
+      "age": "53m ago",
+      "dot": "info"
+    },
+    {
+      "title": "Brazil Meets 2027 Tourism Target Ahead of Major South American Cultural Performances",
+      "link": "https://www.travelandtourworld.com/news/article/brazil-meets-2027-tourism-target-ahead-of-major-south-american-cultural-performances/",
+      "source": "Travel & Tour World",
+      "age": "58m ago",
+      "dot": "info"
+    },
+    {
+      "title": "HSMAI Foundation Research Offers Insight Into the Future of Hospitality Talent as Industry Looks Ahead to 2027",
+      "link": "https://www.hospitalitynet.org/news/4136152/hsmai-foundation-research-offers-insight-into-the-future-of-hospitality-talent-as-industry-looks-ahead-to-2027",
       "source": "HospitalityNet",
       "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "What Won’t Happen in the Hospitality Industry in 2027",
-      "link": "https://www.hospitalitynet.org/opinion/4136119/what-wont-happen-in-the-hospitality-industry-in-2027",
-      "source": "HospitalityNet",
+      "title": "South Florida Airports Recover After Severe Storms and FAA Ground Stops",
+      "link": "https://www.travelandtourworld.com/news/article/severe-weather-prompts-faa-ground-stops-and-delays-at-south-florida-airports/",
+      "source": "Travel & Tour World",
       "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "Gen Z and Sustainable Mobility: Good Intentions. High Expectations",
-      "link": "https://www.hospitalitynet.org/opinion/4136117/gen-z-and-sustainable-mobility-good-intentions-high-expectations",
-      "source": "HospitalityNet",
+      "title": "Canada Expands Newfoundland Ferry Capacity for Summer 2027 as Travel Demand Rises",
+      "link": "https://www.travelandtourworld.com/news/article/canada-expands-newfoundland-ferry-capacity-for-summer-2027-as-travel-demand-rises/",
+      "source": "Travel & Tour World",
       "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Paid OTA ranking didn't end with the AI agent",
-      "link": "https://www.hospitalitynet.org/opinion/4136115/paid-ota-ranking-didnt-end-with-the-ai-agent",
-      "source": "HospitalityNet",
-      "age": "2h ago",
-      "dot": "info"
-    },
-    {
-      "title": "The Gulf Needs to Rethink Its Obsession With Building",
-      "link": "https://skift.com/2026/12/16/the-gulf-needs-to-rethink-its-obsession-with-building/",
-      "source": "Skift",
-      "age": "2h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Rethinking Ski Resorts Pricing Strategy: Dynamic Inventory Control",
-      "link": "https://www.hospitalitynet.org/opinion/4136114/rethinking-ski-resorts-pricing-strategy-dynamic-inventory-control",
-      "source": "HospitalityNet",
-      "age": "2h ago",
-      "dot": "info"
-    },
-    {
-      "title": "News | Hotels in southern Europe brace for future of tighter water supply - CoStar",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjBoaHRCb0pNQi1kUnJKNnZKQzhFcjRUQktCZXI1RU1NM1J0cnJNOVpsaXEwYmZRZ2t0bWVrMjZKRVVpWkdJTDdyd2daNjRHYU42OGhNeTlYTERTUlJ4Q1UzU3UwZmdLS3R2X3o3a2prLXNmSWFxaVZYTjdnTndHWHZ1Y1NnR0RaR25Ya2tXRHRjQTdYdmhBdTNrWU9XZlRrX192d1lHMkVkSE0?oc=5",
-      "source": "Google News",
-      "age": "2h ago",
-      "dot": "info"
-    },
-    {
-      "title": "The 48-Night Visitor: What Two Decades of Selling Canada to India Bought",
-      "link": "https://skift.com/2026/12/16/the-48-night-visitor-what-two-decades-of-selling-canada-to-india-bought/",
-      "source": "Skift",
-      "age": "2h ago",
       "dot": "info"
     }
   ],
@@ -200,75 +233,75 @@
   ],
   "tourism": [
     {
+      "title": "Brazil tops 8.2 million foreign tourists in 2026 arrivals - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMU1BdmU3YmxGNGdvcW04UFZqem5OZmM0aEY5MFJIZWJiX3cydGN5YnNxSHkwY2NaSndzdUFMREpQWVZ2dUxSSnJIRjZJU3pXTEI2N2hlRHFaMGs1THE0RllXaWZYajBZV0VjdDRTVUJpYmpGNkRFd3BFRWJWb2ZLUU9Id3RZcEsyUHNxM1N2YThFWnhuQlFENHZaZGhLX2hXOUg2cjdJSDF6ZjVaZjNTSkN5WXpsQ0lF?oc=5",
+      "source": "Google News",
+      "age": "19h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Tourism Growth, the Gulf Fall Behind, and Receipts Inflation Impact - Hospitality Net",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVVaX1AwVW4yU1hDc1lEdGd2M0hiNlI1LWhEYURuNWtyM3o0M2hkR2dWT2thb09VaHNwYXdMRVhEZjlsbDA4N0M3cVBicE9FMFY4aWdOR2pqSElWMnBoRDlIbUNYSDdkMDB0bGNzTTRuWGdGUERTRHVuaTRmRHZnc000TnJjSDB5UkFyWW5qQ3V0UU9ubzctUW5aSmU0QzJPaHV0V3Y5T1NsdzRHMTllV3VB?oc=5",
+      "source": "JTB",
+      "age": "20h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Turin closes 2026 with hotel occupancy above 70% - inITALY",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZl95OGRiMUJVczd0NzNqOS1FR3ItZS1fVXhUSXRCR09sbE9ySnB2UWRoOTBBalhNRExpcHRWLTN5V0xtbU5LNS1USFB5SC1wYzFqUXpHV0YzUWJqaU1FWTJrTWxiQnBLUmZLRzdWd0hSOWJWQVRfWU9tTWQxQTBEQzJMUkpjcTVONVp6eG5uX3JPR2hJcmlFSnRjc3pLZHJoMVZWWTBB?oc=5",
+      "source": "Google News",
+      "age": "yesterday",
+      "dot": "info"
+    },
+    {
       "title": "Jamaica Targets $1.8 Billion in Winter Tourism: Hotel Recovery and More Flights for 2026/2027 - KarloBag.eu",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOejMwYTI2TnNTRlI1a19ZcG12dncyeEx3SU5URnlBQzRobzJvX1hqYzdHb3V2aTEtSFVfTjZoX09kTDVUN21HcjIwLXhQUkFOdGtXOVJsYjBPWTRZNlRCSGtUWDFoSXAwSGVRRXAwSldwRFdkMTBwRzNjX3FLT1BjNzYzMjNldHY3Tm4yOFlpWTA0aWRUYmhmRktuS0ZuZXB3YVpoeFR3Y2FjX3g2VEh4WW1fQUl5ZEVW?oc=5",
       "source": "JTB",
-      "age": "1h ago",
+      "age": "yesterday",
       "dot": "info"
     },
     {
       "title": "Brazil received 181,896 Peruvian tourists up to November, exceeding the total arrivals for 2025 - Travel2Latam",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSjlncUU1M0RxYXhPWm9YSFdvak1OeUVUV28weDcxclBBQmY4TXZkeExZbXppWEFzUFQxQ3hGQ2NLSEZmRGUyS0JkekdLa2pORVh2bGxjRklrdS1zQkp0dy02S3RGaDB6TnNPNEFmN3QwLThmdjVrbjh3QWZKOU9wbWl3ZzRGWUt0RzJpRXFyZ3VERGRHVzRoWHhwNUpWQURYWFdBOEU0Nmp6ZVAyUVlYbFNjcGVkLTlidXl6TVNfalkxY2ZSX2ViRW9XTmpkMGQ4eTFiSw?oc=5",
       "source": "Google News",
-      "age": "2h ago",
+      "age": "yesterday",
       "dot": "info"
     },
     {
       "title": "News | Formula 1 revved up hotel performance in 2026 race markets - CoStar",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYW81TVFQcFVQSzFjdWR6am91dkdGaHJmU3Bpd3dIUERwRXQyaGRVOXJ1MTdJd2p4R2NEVFkyOG9Ra1FFaHo2Mjd4OEtLajNhWTVrR1lQdDQ5UDhCWHpfbVduNEhrd0kxX253aGlqX1ozVi0tSE42YTUxRGVoS1M4R2s5OG03OTUzWTlTZlQwdlVFTlhhRnNNcW1odVJJLUM4?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "15 Dec",
       "dot": "info"
     },
     {
       "title": "Road deaths rise sharply in the Highlands as 21 people killed in a year - ScottishNews.com",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZU9FSU1FeTBuLUdCQVp0ZmgzSnJOd2U1UWEtRVYxZkpFTmFFcXNHMFA0SUowWE1PdjVzeEFVZ3ZsVUpkellpSWhPQTlTbVl1ZXpQUnNrTFhiYXZuZXJGOXlXeU4zWGhiTGZvSjMyTV91OG9EYzFmUGtZdHV5MlNFWVhBdkdIaVpPTTFrUGdERXJHVGYxQkkyWExaQmFxNXRiSC10cUd3Ykc3NTNXSHc?oc=5",
       "source": "VisitScotland",
-      "age": "yesterday",
+      "age": "15 Dec",
       "dot": "info"
     },
     {
-      "title": "Porto is driving nearly three-quarters of Portugal's airport growth as Lisbon's passenger traffic nearly stalls - Latin Times",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamItWkpSODZiVmdkRVI0MUg3X2E3d3hPemFWVkcyTlJENEFCVTUxbDVOWFp5TnM1UTdnVFVmQm1EYXR5SGxxYmpOOTQ0Z19OZnFMR0toOVUxZlNLb1M2ZHN6aVRTSUNfcnctRWxBQlFiYUp3U04yOS1LVWJIemtBVnNB?oc=5",
+      "title": "RateHawk reveals top family travel destinations as bookings rise 22% - Travel Daily News International",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUGtPQjNyOXQwc0RqaTlwb05aWXd0Wl9IRWRkT2xEUXUxYWFiM09FbWtEUjUwR2FUb25tVGhrMzVOb3NXZHNzVUxOTVd3QmhMQV9Pc2tGSm5ObExQSVMtaktLTUVWbnRwMXJLbDVQYTN0R2k1TkY2YXdhNGZzalJPWDhtUnBiZmZCRXBtRXhHTzRiSXRYcFE?oc=5",
       "source": "Google News",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "Women's World Cup 2027 Power Rankings: Alarm bells ring for USWNT after Jamaica defeat but group stage draw doesn't punish Emma Hayes' side too much - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUHByTU85X0NiTUUzalJIN083UWFPYnhscl9fay1YLVVuY2pNbzRSbndLd1RKN2FNdUdxYkpDa29fMlBudnd4a1hZd1RaOXo5aC1GcGpZb0JNSWwtWWJqbFM4dnhoanU2S0ZxcEpWbjRBeXZQdjhNSlEtXzlxd2NLSzdKLXk0R3JtNlk2MnQ5UFVfZWpnTndnQg?oc=5",
-      "source": "Google News",
-      "age": "13 Dec",
-      "dot": "info"
-    },
-    {
-      "title": "African Tourist Arrivals to Zanzibar Surge 58% as Regional Travel Market Expands - Uchumi360",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MczRyYVVaUFpyMU9kRTBNdlJRaUVZbkhVU0piQzJ6VHFOellCRmt6ZEt1UXRLaEd5RXdnbW1JbTBMc2RvSEdsT19ESkd5OHFjbWdxd3RtajQ4d2pTOC1DZUstcmhEM1NyZzM0Nmp5WWRWcWs3dUxRMENmSnlCNW8?oc=5",
-      "source": "KTB",
-      "age": "10 Dec",
+      "age": "15 Dec",
       "dot": "info"
     }
   ],
   "airline": [
     {
-      "title": "Montego Bay Airport Guide: Jamaica’s Tourist Gateway - The Aviation Hub",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45S25zU3RncFpmajhZQzh5WnNadGpHSGg5LUt5cTdIOFRROU81YkVvQmJyS0JRd0tfckpMT2s1WHBjRXFpb0ZRYjBFTmRBTVVISXIzU2pLeGd5T0tmWGdQT3FoQlVhZw?oc=5",
-      "source": "Google News",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "easyJet and Ryanair Strikes in Portugal: Dates, Affected Airports and Passenger Rights - FTN news",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNckJucm1XSnExTGpVaXY5YmxzdXRIcXZCdWpCZUQ4T3BhYzNOemdUOTFxOVZzelVWOWRvWEYwY2g0WUdKRnFfYWNEd29FS3RGNlZKYkd4MGhzSk01SkxCbndZMnlsRFlxLUwtVDdNbmhBbU5IendldlcxMUZMZHBFblRqNHEzaF9DXzNhd3ZTcFZyX19RZ0NaT0pMeEZxMVNIeFFkckRvSEwweS1wUnRzNFNyVWQ2Zno2TUYyazVFYlBlc0lm?oc=5",
-      "source": "Google News",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
       "title": "Dalaman Airport Guide: Gateway to the Turquoise Coast - The Aviation Hub",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TeG1HVVFHemViTERVSlVkN0pwYXRTblZ4YmFTMlE1Nnc0OEpNMVJYLWNLLXNGWUJpSm5HTEtRWEVwNnZ3aU9YVkNEOEp6cDhLWHpaNVJNbnJlcUsxVjRhTA?oc=5",
       "source": "Google News",
-      "age": "13 Dec",
+      "age": "15 Dec",
+      "dot": "info"
+    },
+    {
+      "title": "Montego Bay Airport Guide: Jamaica’s Tourist Gateway - The Aviation Hub",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45S25zU3RncFpmajhZQzh5WnNadGpHSGg5LUt5cTdIOFRROU81YkVvQmJyS0JRd0tfckpMT2s1WHBjRXFpb0ZRYjBFTmRBTVVISXIzU2pLeGd5T0tmWGdQT3FoQlVhZw?oc=5",
+      "source": "Google News",
+      "age": "15 Dec",
       "dot": "info"
     },
     {
@@ -277,61 +310,67 @@
       "source": "Google News",
       "age": "12 Dec",
       "dot": "info"
-    },
-    {
-      "title": "Montego Bay Airport Opens a Second Road Before Holiday Rush - deeparrival.com",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGlaY3JiZUwzcjhxYmlFSjB6RlZhbjdmcGp6Mkc1YlROWV94YVd3UWRTLXBkZlp0dHBteUY4cXRZdU9Sb2RvUjZENDM1V3ZmUzNfRnRHcjFQY3R4dTVBZEphdG1oMHcxeElUTnRTdC1nVE9IdGJUM0hrX1V3cWpudE93LU9Ic0lsam56QVpmZms2LXUtclJr?oc=5",
-      "source": "Google News",
-      "age": "10 Dec",
-      "dot": "info"
-    },
-    {
-      "title": "Ready for the winter rush - Sangster airport prepares for Christmas peak with new access road, expanded facilities - Jamaica Gleaner",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0dqQ3RoVGZzeTBkczN1RUd5UzRUU3pXZ0o2TUdMY21TSXJ0bm50X3RjU3NwZkt0MG1pVzRHNkFESXgzVDNZVTJoV01Bd3pWSExwZUIxejU4Y25LYXpZbWFyWVFOTkRrcEhfRy1WblRzb190TU1WcUJtX01lazRrODZuX3VwTzctLTVWdkFHckJ3ZnljamhTRlAwb1JWMmR0a0tFeTI2YTZNWVZsbUtISVhrU0d4dU1ZV21jcTBYaVQ?oc=5",
-      "source": "Google News",
-      "age": "10 Dec",
-      "dot": "info"
     }
   ],
   "operators": [],
   "macro": [
     {
-      "title": "Agents advise passengers ‘not to panic’ over pre-Christmas Aer Lingus strike threat - Travel Weekly - Home",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXl3SWZoZ2NBQnBkdkt3MnJ1dGF5c3FSdXdqb2g2MjZ3OVRHQUhVZ01hRXJjbHdxVXExcXpxZlZrOEtONDlaRmU3Wk5Ed3U3cmloLWZNRWFSM1lnb1BBNDF6QXNpR2NrSk1rY3RNdUd3VmNBOWhsV0pMUGZoeDBpLS15YUwyZHNXYjUwNXRsUGs4bDFQNzB3Z0JzeWVMUnlrSFdQdU8tdTN6cVd1SFpUU0M2YmU?oc=5",
-      "source": "CSO Ireland",
-      "age": "10h ago",
+      "title": "UK consumer confidence holds at -22 as major purchases dip - Direct Commerce Association",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDZ1cVNFY25zc0RFTEJ4TjY2UzhnMHVzejBCSUZPNWhieHNma2dmZF9oR0hUQmN5NHdVTXlmODF3QmFMWUxvRDVubmNTZ2xKcEktdW1wMVlDdkFCRk9aMXd2UE0yU2ZGTDQwMnJPT1ZOWFo3MnFJX013YTdDRXFDZg?oc=5",
+      "source": "GfK",
+      "age": "51m ago",
       "dot": "info"
     },
     {
-      "title": "Christmas inflation 2026: Gifts up 4.3%, holiday travel up 21% - AOL.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQy1pdjUtQ29zZUUzdEVZd3o2YXJRZWdqdV9FUEpoZUQxWU00TXZRd09fYlR5U3FMd1RmTGJrRm9UbHAzQkYtNlphdzZBa2dHM1huX3dVTWx6cldNTGtkR3BwcnFLQW5Scm5XbU1JNm1ENXJkQlVvSDZUVXZsTlJsOG5lRlU?oc=5",
-      "source": "ONS",
-      "age": "yesterday",
+      "title": "GfK: UK consumer confidence remains stalled at -22 - Retail Sector",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFNzbVFEZTZWMzk0bnZJWUFXZmhSME9XOGNYQnJiX2lVX3FST1Nrd29Na1ZIdjI1N1lXcjVVeFFGU1ByMGNvT1kzOUpEaHh2a19LSGtpZXY2T3Rua21hYk1YZi1TRDlyUjZ2blBkR2dLQkVFTTN1ZTJQLVFnaFlsT0RBbzBQRkt3em1DbmFISGlOa3lRbGRzUmttb2xWOE9VczRuV1ZoM20?oc=5",
+      "source": "GfK",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "Homeowners brace for a Christmas rate hike that will drive up mortgage costs as Bank of England plays Grinch - This is Money",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUkFoSm5pckJ3ZzB4X3NIU2NiZ1RxaXFVVGhncE84aUp3SHFxTTFVbjI2Q3B0MVB6NTVQbmtsdFR6Z2QxWC13MnhuSmIxSlN3NTZtY01DaGFtLUFoaUZxaVRDcmFYaUItSk1kdTdCcm1kd0l4elJIbkQ0czZQb3N3dXdENDhTckRoWGMzc2N3VHpEdnA1T1lUdkdHUW1xbm92SUtjRk9XVTVYbXJ4Ym1xanhyek1mMER5Y3hIaEpEX2VHZmRnb1l1ejVBWEhGYVRvNzBHRGVTLXVKbnB4NWhyd0xVYw?oc=5",
-      "source": "Google News",
-      "age": "14 Dec",
+      "title": "UK consumer confidence 'downwards' trajectory will continue into 2027, GfK warns - Business Live",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3IwWE80dU5NMzB0clFNX1hUYXdNNzJpblZ0RFdHb1hMejdZTEZ3Y0pFOUE5SDRFQWtWTzVURl9qVFVaMk5rSG83RGF2clJYUU1zR0ttUWRIdlVyMkdOVXQ2M19yakZjWkt0dFN2WFNJekRQeFgyWm1GZGp2RTQ5ZFBBdUlvQ1M1UUZxX3ZPWDJidmQwaG8xdWpodnRxSkNGOEHSAacBQVVfeXFMUEJ5bEFua1RGak9KRTBXWE1XZnFPMlBTbGs1Zk1NT1hUUkhBVUVsb3ZOQWFyQkZwdDhibmt1bmRUVE1fb0VXcGhKRmNMME1vcjZDOG85V3g1SDhLLXloLUZKVTBFNUxROFBVZzE4Zk5KcXZfY2hTbmMtTjNiMGJWbGl3WE5wTFBKZ0dDSm5PczQ4RHdpN0RYdlFxWmJEZlZXV1JaNFB6UDQ?oc=5",
+      "source": "GfK",
+      "age": "4h ago",
       "dot": "info"
-    }
-  ],
-  "events": [
+    },
     {
-      "title": "Food and shopping at Christmas in Los Cristianos - Teneriffa News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFlzQWZvbHlQT0Z5VlBmV0NxSkNpc1NLMVRTSDVNRTFfUGFCZFhZV0d6eDA3cEdrWEdxdDJuY2dqYmlFdVAzVkp2aFpTQUxTSV9aLWZTM3I3Qnh5aTFtZmZtX2pNUjlUdlNIaGh2UVBFMEtrNXJUbERCSnNnMTQzQmE2UTNLLW9rR09rOVkzOWFTUm5VdlE?oc=5",
+      "title": "UK consumer sentiment stays soft in run-up to Christmas - WTAQ",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNHlIOXdJY2pSQUxla0M4Rl9NenlGdTJ3X0M2WlNjVVNWMERfSy15TW9RNVNZQWNCV2M0ZlpORVMtYmQ4WUhsUWZsWEFvZGJDOUdKT1lvWEZZMkNQTWoyZkVQZmRJSmh0RS1CS1pKZVlzSGZBT0p4VThVX25adk9jYUNUZ1RGYXpJeEJFTQ?oc=5",
+      "source": "GfK",
+      "age": "9h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Consumer confidence remains at -22 as shoppers rein in major purchases - Marketing Week",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOVF4SExtOVNfRDZIRG9PN3B6ckdqaUJjLWhuVTUtWG5fTVd2ZHY4R09mSGFKTDRvN3lkT1lpMVNWdXF3YmtZMUZueEduQ1FQZTJUdk11UWc0Qmo3WS00MWNqWlFuSEJnV1ZraWZVTTBVOENhWFAySjVENC0tdTA5YQ?oc=5",
+      "source": "GfK",
+      "age": "11h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Britain Prepares for a More Frugal Christmas This Year - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeE5OQnl6Y3drUkpiMGJieG5wQTVEWUlucVhsUzI3dHJrYnpVNUhsaW1JUTZYUDdhOUJiSXdoaTlEVmptNlFENEZpYjFPLWtiUkxhNzBCXzdlU2VpMjFXdjYwSHFPNHY0Z3BxSWdIT3VYekFrRGhuQ1FFV2FGTTYyalZkMllNVHFzMl9ueXlSYlBrM3RMakJjWlRmc01WX2Q5V1B2LUsycXc?oc=5",
       "source": "Google News",
-      "age": "7h ago",
+      "age": "11h ago",
+      "dot": "info"
+    },
+    {
+      "title": "​​​Consumer confidence unchanged at -22 in December - NIQ",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0pUeGZwa1UzTXloSnNtNnJFbmJtVDFtZ05zSGdYaklQaHV4NUZ3RnlkWG1LczY0Z1dyaUFsLUF4ZS1KbWdTQnlkVTlfWXRBRWxyaUs2ajc3N19DX3BDWUJCOGltdGl2alZjVFZ0SnJBWExMa0d2N1p6bUNTUmJicjBzT3FDMGJQcWp1SFd1bUNvXzdmVlZ1d2c3dUN6UQ?oc=5",
+      "source": "GfK",
+      "age": "12h ago",
       "dot": "info"
     }
   ],
+  "events": [],
   "weather": [
     {
       "title": "Kenya Met Lists Counties Expected to Receive Rainfall Ahead of Christmas - Nairobi Leo",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUmVQZ0RiRENpcmtzbzRzZWtxZ05TVU1lZHRNT0JTVzRKMTJrWTFBVFF0Y3VxX1VaSG9KNzN0RWRPQmk0TC1veTR6SURQUGNJYXJfRkZINFNnM3hVWU0tZFpLQWw1YUZpNTU1QWktczg1MmFNUlNrbm1zYTMydXNPSHhtQ3hZVkRSMEhTZU1uVm4tNkZBSDBicEpuWjk1SDlLUDlWekswYXJQOVR5MWhwckI0emRNaW8?oc=5",
       "source": "Google News",
-      "age": "10h ago",
+      "age": "16 Dec",
       "dot": "info"
     }
   ],
