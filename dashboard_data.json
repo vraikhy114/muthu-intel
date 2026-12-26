@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-25T13:22:11.281057",
-  "date_label": "Friday 25 December 2026",
+  "generated": "2026-12-26T13:01:50.081284",
+  "date_label": "Saturday 26 December 2026",
   "filter_days": 7,
   "summary": {
-    "total_stories": 53,
+    "total_stories": 52,
     "muthu_mentions": 0,
-    "competitor_changes": 0,
-    "new_routes": 3,
-    "events": 1,
+    "competitor_changes": 2,
+    "new_routes": 5,
+    "events": 0,
     "weather_alerts": 0
   },
   "currency": [
@@ -52,13 +52,13 @@
     },
     {
       "dest": "Kenya safari",
-      "articles_24h": 6,
-      "bar": 72,
+      "articles_24h": 3,
+      "bar": 36,
       "articles": [
         {
           "title": "Kenya’s beach hotels adapt as tourists sleep elsewhere - The EastAfrican",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPamt2emw3ak1qbm50Wkw2a1QxWkZQMUJDUjloMFFLb0w1M2FUcW9qQ0FDSzcyUUcyVld2VmhnNDZ1eWtVZ3VjQl81aTlTZFNyMVpDaUVjYTFCdWFOdXF3dTF6QnpzWWZ1UEpVZlpXTVd1TmppeGkxVVNNQmFkbzhwdldNenhzZEM0akhKNlFOekRsZnIxN1k2TnEzamhDTml3MENzYmZBTFlKc0NLUEJmQm1xek4zSUh2ZGpWb0xB?oc=5",
-          "age": "19h ago",
+          "age": "yesterday",
           "_ts": 1798135200.0
         },
         {
@@ -71,8 +71,8 @@
     },
     {
       "dest": "Scotland Highlands hotel",
-      "articles_24h": 4,
-      "bar": 48,
+      "articles_24h": 5,
+      "bar": 60,
       "articles": [
         {
           "title": "Where is The Traitors filmed? Ardross Castle in Scotland, and 4 Highland hotels nearby (2027) - La Revue des Hôtels",
@@ -81,10 +81,10 @@
           "_ts": 1798030039.0
         },
         {
-          "title": "The Traitors Returns to Scottish Highlands for Series Five - cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JaG15WHdiRWJ6dG9mc3F0Y1lYeFJJM1FVLTZOZ0cyejMtZF9Db2x4MmtvZThSTFoyQy1idUh4eHRYaTBwZno2ckwwOUpkRkZzN3JuLXdjRG9HLVVhTDRKeFlR?oc=5",
-          "age": "yesterday",
-          "_ts": 1798067700.0
+          "title": "Sleep on a train with a Dior spa in Scotland: the Royal Scotsman, from £6 - La Revue des Hôtels",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1dpdlhtd2xqUjA3QWFZdVFXMVhoRGNycVBWaGhvNGN4Vy1GTVduWjFYR0laYkVReDZ4T21HZmxWcjZLcDdhNWpDR3g2bUc0SHNTRmNLcm9tWjBVTklyczYzbWhXUjZBajExZEZlQXdxcHhOR3lPQ1VEV3dGYWthUw?oc=5",
+          "age": "17h ago",
+          "_ts": 1798224197.0
         }
       ]
     },
@@ -111,73 +111,73 @@
   "muthu": [],
   "industry": [
     {
-      "title": "Ryanair to Launch Direct Flights from London Stansted to Volos in Greece in June 2027",
-      "link": "https://www.travelandtourworld.com/news/article/ryanair-to-launch-direct-flights-from-london-stansted-to-volos-in-greece-in-june-2027/",
+      "title": "Australia Qantas Plans Melbourne–Perth–London Route Return Ahead of Easter 2027",
+      "link": "https://www.travelandtourworld.com/news/article/australia-qantas-plans-melbourne-perth-london-route-return-ahead-of-easter-2027/",
       "source": "Travel & Tour World",
-      "age": "15m ago",
+      "age": "27m ago",
       "dot": "info"
     },
     {
-      "title": "Nordic Tourism Sector Expects Strong Winter Demand for Northern Lights Travel",
-      "link": "https://www.travelandtourworld.com/news/article/nordic-tourism-sector-expects-strong-winter-demand-for-northern-lights-travel/",
+      "title": "Jordan Offers More Saudi Travel Options as Tourism Revenue Reaches $7.8 Billion",
+      "link": "https://www.travelandtourworld.com/news/article/jordan-offers-more-saudi-travel-options-as-tourism-revenue-reaches-7-8-billion/",
       "source": "Travel & Tour World",
-      "age": "19m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "Jacksonville Cruise Tourism to See Norwegian Exit From 2028–29 Winter Schedule",
-      "link": "https://www.travelandtourworld.com/news/article/jacksonville-cruise-tourism-to-see-norwegian-exit-from-2028-29-winter-schedule/",
+      "title": "Hong Kong Sun Ferry Travel Changes at Chi Ma Wan From 26 to 28 December for Vessel Repairs",
+      "link": "https://www.travelandtourworld.com/news/article/hong-kong-sun-ferry-travel-changes-at-chi-ma-wan-from-26-to-28-december-for-vessel-repairs/",
       "source": "Travel & Tour World",
-      "age": "20m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "New Zealand Tourism Highlights Aoraki/Mount Cook With Alpine Walks and Glacier Experiences",
-      "link": "https://www.travelandtourworld.com/news/article/new-zealand-tourism-highlights-aoraki-mount-cook-with-alpine-walks-and-glacier-experiences/",
+      "title": "Singapore Opens New Sungei Bedok MRT Link for Easier Tourist Access to Expo and Marina Bay",
+      "link": "https://www.travelandtourworld.com/news/article/singapore-opens-new-sungei-bedok-mrt-link-for-easier-tourist-access-to-expo-and-marina-bay/",
       "source": "Travel & Tour World",
-      "age": "30m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "Mallorca Tourism Highlights Sailing, Heritage, Luxury Stays and Coastal Appeal",
-      "link": "https://www.travelandtourworld.com/news/article/mallorca-tourism-highlights-sailing-heritage-luxury-stays-and-coastal-appeal/",
+      "title": "Austria Faces Alpine Travel Disruptions as Avalanche Warnings Continue in Tyrol",
+      "link": "https://www.travelandtourworld.com/news/article/austria-faces-alpine-travel-disruptions-as-avalanche-warnings-continue-in-tyrol/",
       "source": "Travel & Tour World",
-      "age": "31m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "Sri Lanka Tourism Sees 250% Rise in UAE Christmas and New Year Holiday Bookings",
-      "link": "https://www.travelandtourworld.com/news/article/sri-lanka-tourism-sees-250-rise-in-uae-christmas-and-new-year-holiday-bookings/",
+      "title": "Vietnam Hanoi Offers Tourists 23 Days of Free Bus and Metro Travel in 2027",
+      "link": "https://www.travelandtourworld.com/news/article/vietnam-hanoi-offers-tourists-23-days-of-free-bus-and-metro-travel-in-2027/",
       "source": "Travel & Tour World",
-      "age": "32m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "São Paulo Rail Halts, Flooding and 103,232 Outages After 36.9°C Heat",
-      "link": "https://www.travelandtourworld.com/news/article/sao-paulo-rail-halts-flooding-and-103232-outages-after-36-9c-heat/",
+      "title": "Milford Sound Tests Complimentary Transport for New Zealand Cruise Visitors",
+      "link": "https://www.travelandtourworld.com/news/article/new-zealand-to-launch-free-milford-sound-shuttle-trial-for-holiday-cruise-travel/",
       "source": "Travel & Tour World",
-      "age": "35m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "Sabarimala Ends Spot Booking as Virtual Queue Becomes Mandatory",
-      "link": "https://www.travelandtourworld.com/news/article/sabarimala-ends-spot-booking-as-virtual-queue-becomes-mandatory/",
+      "title": "Tanzania’s Infinity Safari Camp Scheduled to Open in the Serengeti in April 2027",
+      "link": "https://www.travelandtourworld.com/news/article/tanzanias-infinity-safari-camp-scheduled-to-open-in-the-serengeti-in-april-2027/",
       "source": "Travel & Tour World",
-      "age": "37m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "Your Best Employees Are Often Carrying Your Worst Processes",
-      "link": "https://www.hospitalitynet.org/opinion/4136057/your-best-employees-are-often-carrying-your-worst-processes",
+      "title": "5 Dilemmas Facing Luxury Hotel Companies in 2027",
+      "link": "https://skift.com/2026/12/26/5-dilemmas-facing-luxury-hotel-companies-in-2027/",
+      "source": "Skift",
+      "age": "3h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Lifestyle hotels are so back",
+      "link": "https://www.hospitalitynet.org/opinion/4136028/lifestyle-hotels-are-so-back",
       "source": "HospitalityNet",
-      "age": "2h ago",
-      "dot": "info"
-    },
-    {
-      "title": "The Hotel Upsell Should Feel Like Hospitality, Not a Sales Pitch",
-      "link": "https://www.hospitalitynet.org/whitepaper/4136240/the-hotel-upsell-should-feel-like-hospitality-not-a-sales-pitch",
-      "source": "HospitalityNet",
-      "age": "6h ago",
+      "age": "22h ago",
       "dot": "info"
     }
   ],
@@ -218,54 +218,61 @@
       "age": "today"
     },
     {
-      "title": "H10 Hotels reopens the Playa Meloneras in southern Gran Canaria after a three-year renovation and elevates it to the luxury brand Horizons Collection - Maspalomas 24h",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTNKZ3NjTWVsVW03UktYWS1VQ2hsVmF2V3lGSVFGSFhoTVlzREstaVpUekhSNDYyMlh4QjlCUl9QVFJuaXY0QWgyVkF4UmVIdGJCZ1VOTVRMNVFISXFIWlNMb1ByX1FFZFhPUmJwdVh6TzU0dmhjRXYzaG84cXQ2empBVFA3MWFpSHFaVE5sWXM3dHhEUC1kck5xbWRwTlMtdktCNmt4T0Z5bWE3VkdHRXJTUQ?oc=5",
+      "title": "H10 — General offers",
       "source": "H10",
-      "age": "19 Dec",
-      "dot": "info"
+      "link": "https://www.h10hotels.com/en/offers",
+      "dot": "new",
+      "age": "today"
+    },
+    {
+      "title": "H10 — Explore our hotels",
+      "source": "H10",
+      "link": "https://www.h10hotels.com/en/offers",
+      "dot": "new",
+      "age": "today"
     }
   ],
   "tourism": [
     {
-      "title": "The coastal tourism sector is witnessing increased activity following a major festive season boost marked by the arrival of 1,050 Italian tourists aboard three direct charter flights, signalling growing confidence in Kenya as a preferred holiday destination. - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdFB6WTJieG45bkRhVkYyQWlCMHBhMHR3QVNIYTF4a1RpT3RLbVEzRi01YzNkdk9lSTJEa3Q1ZGdsV2ExUS0yRldwREFabFh2WUtqcGVwYWtFY1RyVDlreEZOVUs2bkhwRlF4djVzb0FjLUNTRGxnNGNjampRbmgtcGx4aW44Qm9MdlN6c0lkNzRKWjRENkRKajFIQXVCdFZpV0VMckpOb1hBekh4VDctVGgzcXdMU3NGMS04ZXhqNW9JYnpHbTNUSnNlaS1USUlWLWxQaTF1VVpmZXFCakFN?oc=5",
-      "source": "KTB",
+      "title": "Belize’s tourism industry closes 2026 with growing arrivals and new international opportunities - Belize News and Opinion on www.breakingbelizenews.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXlXTVZuV2FibG1rdFRReXcwcS1uVjctTXF4Qkt4WWJtMTgyU1BOREJPVnVmdG5Jak83YUVIaTNubk1iUDhtYmJobnFUQkpGSTdfWmJTOXJRYjNVN3dzRk9WS1h4d21Ea2tIeF9zWmJja2RwdUVnRFU1UkRWZVR6Ql9fOWVkamc4NzNSTzlmRl9yWnZwSUQ1UU5xZWExc0RncUxNdm4ycVUyVVNzdWk0ZEVvakk5Q1I3RFpLLWh0YUNCQjhIVXRUcjlRa1plRFR2RHhEaFZvVlo?oc=5",
+      "source": "Google News",
       "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "Record growth for tourism in Morocco in 2026 - Travel Daily News International",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWR2OHRrSTU3aTNMeUlEY1F1Q3BJOGl1Y3hPbmN3dEJUNzNGbFdnQlRwWk1DQ2l6TExYTzdjeGV2LWVOcTB1RGhvdHVBOFRBTVQ5Wnp2VmhaNkw1SEpPVnp4T2JQVFVnc0tjZWNQcTh4cGZUS3FNQ3ZNblZOTlNvX2EtOFZTZHBNbDJWOGNiT3dZdw?oc=5",
-      "source": "ISTAC",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "Road deaths rise sharply in the Highlands as 21 people killed in a year - ScottishNews.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZU9FSU1FeTBuLUdCQVp0ZmgzSnJOd2U1UWEtRVYxZkpFTmFFcXNHMFA0SUowWE1PdjVzeEFVZ3ZsVUpkellpSWhPQTlTbVl1ZXpQUnNrTFhiYXZuZXJGOXlXeU4zWGhiTGZvSjMyTV91OG9EYzFmUGtZdHV5MlNFWVhBdkdIaVpPTTFrUGdERXJHVGYxQkkyWExaQmFxNXRiSC10cUd3Ykc3NTNXSHc?oc=5",
-      "source": "VisitScotland",
-      "age": "19 Dec",
       "dot": "info"
     }
   ],
   "airline": [
     {
+      "title": "Lanzarote Airport: Calima and Crosswind Divert 18 Christmas Flights - MiGFlug",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSk1VbmwxM2tUeEZwaUV3Q1NJLVo5U1AxRDNoNVJNQkRNc3kxb1ZBMVJlTk81OUEwdHpEbXZNSl9ubWRfcFZuNVlpa19GX3QzRmpBa3FrUExHV0ZLbWpjaWlqU1Fnb2dGY3Z0OU4wREtzTDQyQUJvQ3laS2lLR2RsWnlzQWM1LWpNNUhGaW5qTGJ1Z3JLTTVwbkdGRWl6YWhnNGtDQVVtOA?oc=5",
+      "source": "Google News",
+      "age": "yesterday",
+      "dot": "info"
+    },
+    {
       "title": "Dalaman Airport Guide: Gateway to the Turquoise Coast - The Aviation Hub",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TeG1HVVFHemViTERVSlVkN0pwYXRTblZ4YmFTMlE1Nnc0OEpNMVJYLWNLLXNGWUJpSm5HTEtRWEVwNnZ3aU9YVkNEOEp6cDhLWHpaNVJNbnJlcUsxVjRhTA?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "23 Dec",
       "dot": "info"
     },
     {
       "title": "Montego Bay Airport Guide: Jamaica’s Tourist Gateway - The Aviation Hub",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45S25zU3RncFpmajhZQzh5WnNadGpHSGg5LUt5cTdIOFRROU81YkVvQmJyS0JRd0tfckpMT2s1WHBjRXFpb0ZRYjBFTmRBTVVISXIzU2pLeGd5T0tmWGdQT3FoQlVhZw?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "23 Dec",
       "dot": "info"
     },
     {
       "title": "Kos Airport Guide: Charter Flights to Hippocrates' Island - The Aviation Hub",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TcWVTMEZkc3ZZT2Zlal9ON3FUbFdOQ2tTRWpDM1JxMGhvclpsWWJVODJRSjI1NXlZQUtpbXZlSVA2NUlyMEZyS2VMN0QzLU5DTmN1cHlETHpRVlU?oc=5",
+      "source": "Google News",
+      "age": "21 Dec",
+      "dot": "info"
+    },
+    {
+      "title": "50,000 visitors in three days as Jamaica's winter season takes off - Jamaica Gleaner",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR1U1MFB0VWlwRnVWUDc5blFVZXdQSUlVdmF0ZkkzcW40cGtSa1plWGVkbzBFdWI4WFU4Z2JOMGV4V3Vvd2hoWGFSRHowU3p6YmdHYThkVGgxRkR1bHI0M016dGM2aHRfR2F3WDA3QTZJYU14STNJaGhMUUFqOVh6aVptTVVub2NJelEtTmVrYTdEd0lkclp4RW1pV3VmUTBhOXVmQW9R?oc=5",
       "source": "Google News",
       "age": "21 Dec",
       "dot": "info"
@@ -285,48 +292,11 @@
       "title": "TUI discount codes for December 2026 – £400 off code - The Independent",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmSU9zZlZMZlZRUjZGbnlaek02M0Z5VW9zNm5YNXFrbnAzc0d3NUlIcXNETDd0b3BWb1JpaEVydUhFcURBeVV5cFNob2U5T0ZLRWk0Wlh6bV9TWGxSV01aQ2R1V3lPWFpyLTc1WTMzaW5yN291MkE?oc=5",
       "source": "ONS",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "GfK: Consumer Confidence Unchanged in December - Insight DIY",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNemxZS2ozOG14alM2U1F0NUYxUU9STDFnMF80ZHlwZVFQT3hRXzE4M21pODVFWWRWZGhXeFc4Z2JoR1lYN3dRSnJ0YmZacUhCaU5aT3BWN0hlbi1CWWcwZmlLSmhBV3J2ZkxDS3pjeWR5YmkzaEFkcVJQd2Z4NENCblBzVG9vRjU3cVV0T3lqNEJKLTg?oc=5",
-      "source": "GfK",
-      "age": "18 Dec",
-      "dot": "info"
-    },
-    {
-      "title": "UK consumer confidence 'resting' in December but downward trend expected for 2027 - GfK - FashionNetwork - The World's Fashion Business News",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZGM0ZzBFeFpiellVYl84anNDWGhoVm03Q2dURW8zMzRHNjZxWUxpTXJkSERuUUVLQU9kUmdaYVZvSF9ENGhzaVVOV0k5bnhsa0pYbndEanQzS0l6VVYwOWpEQTRnS19EV1dqT0VZd1JmM09GeVEyVHFTOEU3OWdkN2NmQ3dCb0RVbGFUUmdOUUd5Uzh3VnBmR19taDFiazF0RjFpOWNBRTBUTk1RV09hdV8wVlZUeXlPU3h5Y3FZTEtUaFMyY1Z6MDNEYw?oc=5",
-      "source": "GfK",
-      "age": "18 Dec",
-      "dot": "info"
-    },
-    {
-      "title": "UK retailers face tough start to 2027 as shoppers rein in spending - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTTU1SzJKVXRHM3ZKSnJhSHRSWjdFcDU3QjlheTVaQUU4Z0l6bmpWeVBTT3JwV053dGw1NkVTcFBrRzZBVHZ3Sl9zNmdpeE5wbTFhQUVUV3FqbU9kQ1V6bFk5OFRlTW84TXFjMFpHQ0k4LTNxM0ttLWJLTl9CUXdOeG1taTlmcDJxUVJNbWl0ZDY?oc=5",
-      "source": "Google News",
-      "age": "18 Dec",
+      "age": "23 Dec",
       "dot": "info"
     }
   ],
-  "events": [
-    {
-      "title": "UK Bank Holidays and School Holidays 2027 - WhichSchoolAdvisor",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHNLb2Zpb1dGcjluSGZsWWFlMEQ0cmFyOG9pN2NqeHd4VnhOSjdiSFpHb0JIZW5sTm01LUJTVUlZQXQ5MDc2QmcwUXNLbElkbkRBT25OZm92SnV2ZUM3THdqNExqbW1BUjVPWkpNQVB3Qm9vcHdvU2RaV0dFNlpHWXpXLXV0NzVaNlE?oc=5",
-      "source": "Google News",
-      "age": "22 Dec",
-      "dot": "info"
-    }
-  ],
-  "weather": [
-    {
-      "title": "Kenya Met: Why El Niño failed to bring widespread rains - The Star, Kenya",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORF9USmlSOUMwUnJUTGFpZjdiUHFhV0NUTmVYWkY2M0hwRVJ1VElnbzFpZDFRaWR6RTF3VGpzcndkUHdfeWtWQXdlRVJCWlZ3M0xWazRWNFVZak1HdWVac0pBOG9VMjRuczkwbU5JZ3d4bnZsbUJSOTdVUDdSMnZFUUFoNGtiOFRQX0tFSmViX2dsd1dUcFBBODNVRDBwQQ?oc=5",
-      "source": "Google News",
-      "age": "21 Dec",
-      "dot": "info"
-    }
-  ],
+  "events": [],
+  "weather": [],
   "reputation": []
 }
