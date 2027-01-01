@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T14:00:34.565718",
-  "date_label": "Wednesday 30 December 2026",
+  "generated": "2027-01-01T14:48:55.430356",
+  "date_label": "Friday 01 January 2027",
   "filter_days": 7,
   "summary": {
-    "total_stories": 59,
+    "total_stories": 68,
     "muthu_mentions": 0,
-    "competitor_changes": 0,
+    "competitor_changes": 2,
     "new_routes": 6,
     "events": 1,
     "weather_alerts": 0
@@ -13,13 +13,13 @@
   "currency": [
     {
       "pair": "GBP / EUR",
-      "val": "1.199",
+      "val": "1.200",
       "delta": "unchanged",
       "dir": "flat"
     },
     {
       "pair": "GBP / USD",
-      "val": "1.278",
+      "val": "1.271",
       "delta": "unchanged",
       "dir": "flat"
     },
@@ -33,27 +33,39 @@
   "trends": [
     {
       "dest": "Algarve holidays",
-      "articles_24h": 1,
-      "bar": 12,
+      "articles_24h": 2,
+      "bar": 24,
       "articles": [
         {
-          "title": "2026 Hong Kong Event Talent Demand Ranking: KOLs Take No. 1, Followed by Brand Ambassador and Models - Plataforma Media",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UaEtFdFFlSUVoc2dlWE1SZ1E4bHhub0cxbTFpQ29BbHZxdGNIdC1ZWFB5eXcwcGZTVS1Dd1FWRlYtaG1XaWRDVVJseFFUMkxfMk5UdTJDcTh5cnNMdVQtSmFXVEVhdEFFWHR6NklFM1VNNm5OUlN3?oc=5",
-          "age": "27 Dec",
-          "_ts": 1798415400.0
+          "title": "Manchester Airport details summer holiday capacity hikes - Travel Weekly - Home",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaWdORHdSV1AwaGNfMjFKUXRUNFRiTFlJWEpaVUwxdE5vazNnZ19sY0RoaGdoRkI3RnNyd2tuaUY1SW5idWpha1FEcEF1cTIydHVLQnRKcW94Q1Z3Ql8yM0lscTItT2trUThmcnpwMmtMVW5VZktGa0VnQkY2NlZNQWdZeS02d3o5SUlmYktZQnUyVGE0?oc=5",
+          "age": "yesterday",
+          "_ts": 1798699980.0
+        },
+        {
+          "title": "Manchester Airport reveals 10 holiday hotspots set to boom in 2027 - NW Mail",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTmtXVlozclRUdl9BTzR3UFEzVzBCTGJXdzNqZEttVFhubjVBRXM5Z1lrYmxBd3E5dkFVcld3TTF2REh1VzU4MUFlS3kxYm9DN2pBY0p2ZnA3WGhDTEZhSVhGOHhQR0wxTXBZa2Y1SzRvVzFreTNKVWRSbHlHWFVabTMxbGFkei1oQU9uZ29qRTdnNUlQZW9HU2VlSS0tRlBqOE9INUQ1TQ?oc=5",
+          "age": "8h ago",
+          "_ts": 1798783426.0
         }
       ]
     },
     {
       "dest": "Tenerife all-inclusive",
-      "articles_24h": 1,
-      "bar": 12,
+      "articles_24h": 2,
+      "bar": 24,
       "articles": [
         {
           "title": "Egypt, European capitals top Romanians' preferences for New Year’s Eve destinations - Romania Insider",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFpWZmk4bHdLMW9lMERsbW1yMGFtOS1RQjFlejJXUTNOdVcxUGlZckUxSTNpQ05lZ0JKMTVubnBjWkhDU0dXOS1sMVJXTk52bE5EOVh1dDU5T0pValdGUUhnN054MkpZS1llTUY1NjhXSm1IYzg0OEQ3VnM1X0hYNFVsMW1tMjZ6bjF4enJqdE1uVG45ZzBhWDhtSGtGLWZncHc?oc=5",
-          "age": "1h ago",
+          "age": "30 Dec",
           "_ts": 1798630974.0
+        },
+        {
+          "title": "On the Beach Discount Codes for December 2026 - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc3FneDRhY2hlSDAzb19heHZ2NlNEbzZMbTZJRGR6S19xZ3Y3R1Ztb0hKR3lrSHdqYTlLaXRvSjlCX01Sb0NlNlU4RkRva0xWOGVJT0VlOTNMMFBkbV9ETE54UnBuYzB6RVpJV3EzTXdlQm84MG0tdXZjcHdWYkJnNldn?oc=5",
+          "age": "28 Dec",
+          "_ts": 1798473733.0
         }
       ]
     },
@@ -63,128 +75,135 @@
       "bar": 12,
       "articles": [
         {
-          "title": "Kenya’s beach hotels adapt as tourists sleep elsewhere - The EastAfrican",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPamt2emw3ak1qbm50Wkw2a1QxWkZQMUJDUjloMFFLb0w1M2FUcW9qQ0FDSzcyUUcyVld2VmhnNDZ1eWtVZ3VjQl81aTlTZFNyMVpDaUVjYTFCdWFOdXF3dTF6QnpzWWZ1UEpVZlpXTVd1TmppeGkxVVNNQmFkbzhwdldNenhzZEM0akhKNlFOekRsZnIxN1k2TnEzamhDTml3MENzYmZBTFlKc0NLUEJmQm1xek4zSUh2ZGpWb0xB?oc=5",
-          "age": "24 Dec",
-          "_ts": 1798135200.0
+          "title": "Wildlife Tourism Goes Mainstream as Travellers Look Beyond Tiger Safaris - 2027 Guide - Republic World",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZkJRMFpYQ2kxdEk4SHI2Mkhyek1BbFctQndfOEFlTURSTGtZelNOUzJZblY1QXZKT3doQlhTcGUwR2dOc29UUWFZcjN5d2huMmg4TWdaUmRTeFNxWm96dGY0VWtkeUM5blU0U0VvcHJlNmFzMDNkQW5xVkJhVDJheHJCZkp6REdxUmk1UzhpaUlMYU1ZWHhuVDdVX0o3ellFMmRWcHJNYmh5SFU3Q1BXRlFoNm9OTzh6MTNrM3pWR3pIMmxlaFJ0b2piaWRHc3hPMk95QtIB2gFBVV95cUxNR0FibVA2TTlKN1E1UXRMRFFtdzY0bXZVQmNwTW90WnpSM0RVWHVhdXB6cEdFU2ctTDloTXFqWThHZHAxUjRaUkl1ckNrS18yamtXUTRGdnhkVDNQdklHV0Rvdjh2WFRZNnVoUW80Wk92M3p4bmFVYVBVQjZoTDhHdmVXQlZkUkJPZm5KYlhkeHpNa3o4bFV6U09UbWgyLVh2WXh1RG5nOVhGR2hTYm5Bc3FnblY0cUQtOEhveWFrU21NYnZuSjdXRUVDUEQzM1Q3QjFudEtjVWg2UQ?oc=5",
+          "age": "2h ago",
+          "_ts": 1798804195.0
         }
       ]
     },
     {
       "dest": "Scotland Highlands hotel",
-      "articles_24h": 2,
-      "bar": 24,
+      "articles_24h": 3,
+      "bar": 36,
       "articles": [
+        {
+          "title": "The 17 best Airbnbs in the Scottish Highlands (2027) - Time Out Worldwide",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFpxcFpiV3NPb2FNcVdTeFlFSGU2N2VtUGgtWnJsX1k1bllhS3h6WUppU2hKYXgzWDNDQ2ZpRWVhbnpiaUMyTlpVd3M3bEFOVmpSZjhRTTFIWXVzMDFYWDFPaWF0eEVwOW10bVhzamN1NUxyT1VscE9NVC1zMTltZzhJRFdrUUlw?oc=5",
+          "age": "30 Dec",
+          "_ts": 1798588800.0
+        },
         {
           "title": "Four under-the-radar destinations to put on your 2027 travel list - Wallpaper*",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnZ2VpMmVHQjA0MW55LWxtMmE5NzFVS2RRcnpJd1p5QVctOXRnclZsbHM2eHJsODYzNGtnM2hMNUJtMi1HUmctalI5ckVmRFUzZktYbUNVVzNQZW1iazBhcllybjBKTlpE?oc=5",
-          "age": "21h ago",
+          "age": "29 Dec",
           "_ts": 1798561292.0
-        },
-        {
-          "title": "Sleep on a train with a Dior spa in Scotland: the Royal Scotsman, from £6,750 per person for 2 nights - La Revue des Hôtels",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1dpdlhtd2xqUjA3QWFZdVFXMVhoRGNycVBWaGhvNGN4Vy1GTVduWjFYR0laYkVReDZ4T21HZmxWcjZLcDdhNWpDR3g2bUc0SHNTRmNLcm9tWjBVTklyczYzbWhXUjZBajExZEZlQXdxcHhOR3lPQ1VEV3dGYWthUw?oc=5",
-          "age": "25 Dec",
-          "_ts": 1798224197.0
         }
       ]
     },
     {
       "dest": "Cuba holidays",
-      "articles_24h": 10,
+      "articles_24h": 9,
       "bar": 100,
       "articles": [
         {
-          "title": "Cuba travel advice - GOV.UK",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zbk9GQnBiUDVQSFU2QjFocmQ5UC01SnJIQTFzUlFacFlGWUNEaHNpMFY1bUlYbFgwRDFIelZlTmx3M0w2aW9CR2lHYkVNN2VCVURfSm5WLUI?oc=5",
-          "age": "28 Dec",
-          "_ts": 1798444800.0
+          "title": "FAA airspace rules over Cuba disrupt holiday travel - Dakota News Now",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTFVwVkxXYUs5UzRqc3lReXE5Szh5ZjYzbGtBMkVsdTZDdDI2dDZ1NHBXRGVzejlrS3RBaXJoSHBTdG5xX1dHZHVTTm1Yc1d0OUVRLTZhcm1zVFFNUnNZNGE2UVZiYUtrOFVFSzdCSXFGVXUyaWlfbkFBTTdLemJVT0FNOG1hS1JOM0VabFkwbHhCb0JaMFNFbHZpMnRqc000?oc=5",
+          "age": "30 Dec",
+          "_ts": 1798622160.0
         },
         {
-          "title": "FAA airspace rules over Cuba disrupt holiday travel - FOX5 Vegas",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWGN5SU9ZZEtVbEgzNVZHY3hZVjMteDcteTl5bkdoR1VEcUtVVjJVRTlXZVJ3cU1yY1RwWmY1ZUs0NzJYeHhOMUhwOWJhTmdFSzNSTW5CV0xicnlqa0pMMUpRcWYxZGhvdEVndFNWazJxWjBvYXNQbEI3Z2UybFhhUVVZVF9KUG5PMEhFV0RMeHd2emYxRlF6VkJwUQ?oc=5",
-          "age": "4h ago",
+          "title": "FAA airspace rules over Cuba disrupt holiday travel - WCAX",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemVYcm5lMHo5VnVPZnJsSlFUQ29qUmEwRGtNTm4xWTROMGc0RF9kVEdfUHBFWlJjNGtOOF83UU93SmhOTXlCanVndlFNRGFhcXNGM2FVWU5DQ3R2UFlzclE3dTBMajNhdWY0Z3Fja1Nkcl9kRE85OENQOHJoMmJGYlFHcFBYdWtJYi16dWM1Rk1GS3dT?oc=5",
+          "age": "30 Dec",
           "_ts": 1798622160.0
         }
       ]
     },
     {
       "dest": "Jamaica all-inclusive",
-      "articles_24h": 0,
-      "bar": 0,
-      "articles": []
+      "articles_24h": 1,
+      "bar": 12,
+      "articles": [
+        {
+          "title": "TUI discount codes for January 2027 – £100 off code - The Independent",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmSU9zZlZMZlZRUjZGbnlaek02M0Z5VW9zNm5YNXFrbnAzc0d3NUlIcXNETDd0b3BWb1JpaEVydUhFcURBeVV5cFNob2U5T0ZLRWk0Wlh6bV9TWGxSV01aQ2R1V3lPWFpyLTc1WTMzaW5yN291MkE?oc=5",
+          "age": "yesterday",
+          "_ts": 1798704000.0
+        }
+      ]
     }
   ],
   "muthu": [],
   "industry": [
     {
-      "title": "News | Single-asset deals dominate Europe's hotel transactions in 2026 - CoStar",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWEVoandzYmtMMXl2UGlwTEhwTmlIVnFGdU9kNy1FR3p2Nnc3clRZWTBDRHg0dG81cjFwWHRmV0F3YkdmLTZDcGZSY3Zya0VUd3ZFbTlTY1dvb3pRNTMxWXFQM0ctWmd6d1BBcGFrc3VDSHZxdG01UjYtUllxMm5JT2JoTUctVFlvdFZBNm9vQ1lzRVZraUJvOVJuLU8tSkNDOVhROTFIYw?oc=5",
-      "source": "Google News",
-      "age": "24m ago",
+      "title": "UK Travellers Can Enter a £500 Airbnb Gift Card Competition This January",
+      "link": "https://www.travelandtourworld.com/news/article/uk-travellers-can-enter-a-500-airbnb-gift-card-competition-this-january/",
+      "source": "Travel & Tour World",
+      "age": "16m ago",
       "dot": "info"
     },
     {
-      "title": "Factors Outside Airline Control Impact Holiday Travel",
-      "link": "https://www.hospitalitynet.org/news/4136265/factors-outside-airline-control-impact-holiday-travel",
-      "source": "HospitalityNet",
-      "age": "35m ago",
+      "title": "Greece’s Athens Tops a Commercial Winter Travel Ranking as Porto Expands Its Flight Routes",
+      "link": "https://www.travelandtourworld.com/news/article/greeces-athens-tops-a-commercial-winter-travel-ranking-as-porto-expands-its-flight-routes/",
+      "source": "Travel & Tour World",
+      "age": "19m ago",
       "dot": "info"
     },
     {
-      "title": "Starlink Is the Selling Point Airlines Are Fighting Over in 2027",
-      "link": "https://skift.com/2026/12/30/in-flight-wi-fi-is-airlines-new-battleground-in-2027/",
+      "title": "Poland Issues Fresh Snow and Wind Advisories for Bieszczady Mountain Travel This Weekend",
+      "link": "https://www.travelandtourworld.com/news/article/poland-issues-fresh-snow-and-wind-advisories-for-bieszczady-mountain-travel-this-weekend/",
+      "source": "Travel & Tour World",
+      "age": "20m ago",
+      "dot": "info"
+    },
+    {
+      "title": "U.S. Hotels Face a Profit Squeeze in 2027 Despite More Business Travelers",
+      "link": "https://skift.com/2027/01/01/u-s-hotels-face-a-profit-squeeze-in-2027-despite-more-business-travelers/",
       "source": "Skift",
-      "age": "42m ago",
+      "age": "1h ago",
       "dot": "info"
     },
     {
-      "title": "Hyatt and Martı Hotel Group Announce Plans to Bring Four Resorts in Türkiye into Hyatt’s Expanding Leisure Offerings, Launch Broader Strategic Collaboration Across the Country",
-      "link": "https://www.hospitalitynet.org/news/4136264/hyatt-and-mart-hotel-group-announce-plans-to-bring-four-resorts-in-turkiye-into-hyatts-expanding-leisure-offerings-launch-broader-strategic-collaboration-across-the-country",
+      "title": "Are French Village Streets Closed to Visitors After Dark? What the Rules Actually Say",
+      "link": "https://www.travelandtourworld.com/news/article/are-french-village-streets-closed-to-visitors-after-dark-what-the-rules-actually-say/",
+      "source": "Travel & Tour World",
+      "age": "1h ago",
+      "dot": "info"
+    },
+    {
+      "title": "16 Family Holiday Ideas for 2027: Where to Go, What’s New, and When to Book",
+      "link": "https://www.travelandtourworld.com/news/article/16-family-holiday-ideas-for-2027-where-to-go-whats-new-and-when-to-book/",
+      "source": "Travel & Tour World",
+      "age": "2h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Europe Sets 2027 ETIAS Tourism Rules for Visa-Free Visitors",
+      "link": "https://www.travelandtourworld.com/news/article/europe-sets-2027-etias-tourism-rules-for-visa-free-visitors/",
+      "source": "Travel & Tour World",
+      "age": "2h ago",
+      "dot": "info"
+    },
+    {
+      "title": "London Stansted Adds 15 Weekly Flights to Egypt and Cyprus in 2027",
+      "link": "https://www.travelandtourworld.com/news/article/london-stansted-adds-15-weekly-flights-to-egypt-and-cyprus-in-2027/",
+      "source": "Travel & Tour World",
+      "age": "2h ago",
+      "dot": "info"
+    },
+    {
+      "title": "Your Hotel Is Training Guests to Expect a Discount.",
+      "link": "https://www.hospitalitynet.org/opinion/4136058/your-hotel-is-training-guests-to-expect-a-discount",
       "source": "HospitalityNet",
-      "age": "42m ago",
+      "age": "3h ago",
       "dot": "info"
     },
     {
-      "title": "U.S. hotel results for week ending 19 December",
-      "link": "https://www.hospitalitynet.org/news/4136263/us-hotel-results-for-week-ending-19-december",
-      "source": "HospitalityNet",
-      "age": "52m ago",
-      "dot": "info"
-    },
-    {
-      "title": "See what Cuba looked like before the Castros, when tourists, gamblers, and elites flocked to Havana - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlhVS0l0aF8tWVBqcmRHQXhyUjRfelV4dnNHZ3kwN3AwQmdDamswQkRPQWI5RmF3aGJCVnl2VlV4SVozSzFCekRKaXRZQk1tT2pTX2lKYTgxQ2I4RVRaVmNtNUd0SGVjazYxRDhnY3l3NXNMOE84c1QtMHVxZ0kzREJ1OEZINWFV?oc=5",
-      "source": "Google News",
-      "age": "55m ago",
-      "dot": "info"
-    },
-    {
-      "title": "China Airlines to Serve Taiwanese Cuisine Across All Classes on Japan Flights",
-      "link": "https://www.travelandtourworld.com/news/article/china-airlines-to-serve-taiwanese-cuisine-across-all-classes-on-japan-flights/",
+      "title": "11 New European Wellness Hotels and Spa Resorts Opening in 2027",
+      "link": "https://www.travelandtourworld.com/news/article/11-new-european-wellness-hotels-and-spa-resorts-opening-in-2027/",
       "source": "Travel & Tour World",
-      "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Japan’s ANA Offers Green Expo Tickets for Eligible Domestic Travel",
-      "link": "https://www.travelandtourworld.com/news/article/japans-ana-offers-green-expo-tickets-for-eligible-domestic-travel/",
-      "source": "Travel & Tour World",
-      "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Portugal Sets Minimum Services for 118 easyJet Flights During New Year Strike",
-      "link": "https://www.travelandtourworld.com/news/article/portugal-sets-minimum-services-for-118-easyjet-flights-during-new-year-strike/",
-      "source": "Travel & Tour World",
-      "age": "1h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Why Leyburn Is the Quiet Gateway to Wensleydale Worth a Closer Look",
-      "link": "https://www.travelandtourworld.com/news/article/why-leyburn-is-the-quiet-gateway-to-wensleydale-worth-a-closer-look/",
-      "source": "Travel & Tour World",
-      "age": "1h ago",
+      "age": "3h ago",
       "dot": "info"
     }
   ],
@@ -225,6 +244,27 @@
       "age": "today"
     },
     {
+      "title": "H10 — General offers",
+      "source": "H10",
+      "link": "https://www.h10hotels.com/en/offers",
+      "dot": "new",
+      "age": "today"
+    },
+    {
+      "title": "H10 — Explore our hotels",
+      "source": "H10",
+      "link": "https://www.h10hotels.com/en/offers",
+      "dot": "new",
+      "age": "today"
+    },
+    {
+      "title": "Black Friday Deals You Can’t Miss: Travel with Barceló Hotels and Save Up to 55% - theseeker.ca",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRW9MWVE5dlJyd1ltRjFDd1I3Mmgwc2JCRkoxM0dIS0h2S2xWZlpIa3BmQUVBTU96U3pxcXZ4WGptanlJbFotbS1Ha0ZlZV8wZVBLRERodm1QWkp6T1MzVmJNVzB4R1dMcEhQcG1xdjR3OUNJZUtkeTdMUC1VTU0xQlpFQzdYbFB2UnpGZlpoUU9GZms0TnFuaURIOU9maDZiQ1k0T2RGb2FFUjg?oc=5",
+      "source": "Barceló",
+      "age": "yesterday",
+      "dot": "info"
+    },
+    {
       "title": "The best Boxing Day travel deals in Canada for 2027 - Canada.com",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3VLNlhvOHJkNlNnVWJEQmE0MnF0Nm1jblZSMUV4SENpaS1RWEFKWDU2ckJQYzN6SEx4SThKODZkWFIyWlV5SHlGN29sVG1qMVcwWTdLbC1hR0FESDNaUEtYeEVMcEgyZDU4dXBDSVF5U2tsSHlGN1RSNnlmaXAtcVNqT1FIUQ?oc=5",
       "source": "Barceló",
@@ -234,89 +274,96 @@
   ],
   "tourism": [
     {
+      "title": "Tourism demand in Europe intensifies overtourism debate - Travel Daily News International",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM0NYLXh2ZWVPa3NGbVhLeDI4Y0xYb2k2anhGYXB3eDJrTWVHZGgyZlRkWWlKaG1OaVlTZm5YaEtrYlN3UXF1cjZ4UTlXQy04UGR5aHYtV21Hd1RndGZSa0hGM1J2RWZ4QWlhbm5kRklnME1kOWdFb1lVQnVIZU1LZEw0X3dTY3BhYzVOOTRiUkFIZjRxZjN1eXV1d3VSN1VsOXhEbnYwREJ4a1phZTc4?oc=5",
+      "source": "Google News",
+      "age": "yesterday",
+      "dot": "info"
+    },
+    {
+      "title": "New growth strategy for tourism in Egypt - Travel Daily News International",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUZIbHdiRFZTWDRjX1lmdGd4M2xrZm82Q0JzNnFCdkVkbElxUnRjLUN5NXFzb0dqVGJFek1HRkw0M2pGV05YRFpkSUZ5ekFOV0wtNlBCY3hFc2h4a0d1UXhWN2ZMRXJQNGw1NkxWMjdHMmNOM1BfeTZFYWZTbmtjelp0ZzFqY1I3YjV4WHBXTFF6WGZFVTBFcHZLei0?oc=5",
+      "source": "Google News",
+      "age": "yesterday",
+      "dot": "info"
+    },
+    {
+      "title": "Three Tests: A Year-end Review of My 2026 Tourism and Hotel Forecasts for London, the Middle East and Africa - Hotel News Resource",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKalRMeElQV1M1WkhPWmlVb3pId0xURlhQeExTUXJFNmVOaHlHdnlQQk1zSF9zbG9HbzZacThRUUJObWRRLVB6aTloM0pVdnNZWFpoelZtalpYUjliUnBTVUhn?oc=5",
+      "source": "KTB",
+      "age": "yesterday",
+      "dot": "info"
+    },
+    {
+      "title": "Line of Duty is back, but what else is coming to our screens in 2027? - Saga Magazine News",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xZldtWDZ3b2hxbTBTSkFDZEZneUFNWWM2LWdHSWp3ZnBINUdJOGJQNk9FakJ1YWU0RkdMa0xfRGE1Q1NjckVvXzBEUVlvNTBnOG9SVFNoMTVvb29zOFJYVE50UXdPbEwyZE9yVmJrdURjQ3RWVmNsaQ?oc=5",
+      "source": "Google News",
+      "age": "30 Dec",
+      "dot": "info"
+    },
+    {
       "title": "US-Cuba Conflict: Economic Impact on Global Trade & Investment - Spherical Insights",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeFpjWGdXZ3ZKMTZFVWJsNXp1bndncGt0eWNwS25GUXlCYUlpcl9mTlltdUNVcUlPQi1yYmN4U3hpSlpYcXhhTC0zUEZ2bGFFMHlzVnB6LWxKNDlCM0tjQ1Z4U1FMV1J2VGczNnlGWTFFZGtWTkY4cDQtREY5bWFJbk1DRHhBTEdxNmdoZ0hPSUhES2szTmZQWFpablNROU9xbV9lRnhiYXBFVHdnd3p1LTZoZ3l2TFJNV3hELVVKQ3QzbnZPbm9ZSFJOWWQ1SlRBeXg0Tl9La2xjZ2o4cjB3czdPN0gwT29sQ3lnbkZ3?oc=5",
       "source": "Google News",
-      "age": "6h ago",
+      "age": "30 Dec",
       "dot": "info"
     },
     {
       "title": "Jamaica Keeps Airspace Open as 179 Arrivals Are Scheduled Amid Caribbean Flight Disruptions for travelers - KarloBag.eu",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU3QwX0tfaGo5WWhFWnhSY3l5MnpTWE5UeEFMWExKeGVBRE43T2N6MGpIbGlQOXI2V3p0TDc0VDRSRnk1bnR3dU8xTmxlUU5xaFAyN3ppVHBkaVpQWjJ4SlR5QlZWWVloRE9YcUVfTlJrdmRQMFMyWWZTNlNWWGxCMGFTM1ZWUFpWUzBxeFhRLUlWejZ0Y3l6QjlMcTktbzdqZ1B4WUc4NllUM0doOXR1M1Q1aXk4cFU?oc=5",
       "source": "JTB",
-      "age": "8h ago",
+      "age": "30 Dec",
       "dot": "info"
     },
     {
       "title": "Jamaica’s Tourist Arrivals Fell 21.7 Percent Through September — But More Than 23,000 Hotel Rooms Are Expected to Be Open This Winter - Caribbean Journal",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81OS1jZnlKTDZNd1JfVFhyUDdfa1RUQzUzanRZa1FpakE3YlhkRzdHdEw5TGZ2M0pIQU12cXBHaUR3NW5ydlBJSXloSjFBd2pGWFUxSG9QRTlvMDBaSW1OeGJTUVJFXzRaSjhYeDdpZklQTWxtdnc?oc=5",
       "source": "JTB",
-      "age": "14h ago",
+      "age": "29 Dec",
       "dot": "info"
     },
     {
-      "title": "Road deaths rise sharply in the Highlands as 21 people killed in a year - ScottishNews.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZU9FSU1FeTBuLUdCQVp0ZmgzSnJOd2U1UWEtRVYxZkpFTmFFcXNHMFA0SUowWE1PdjVzeEFVZ3ZsVUpkellpSWhPQTlTbVl1ZXpQUnNrTFhiYXZuZXJGOXlXeU4zWGhiTGZvSjMyTV91OG9EYzFmUGtZdHV5MlNFWVhBdkdIaVpPTTFrUGdERXJHVGYxQkkyWExaQmFxNXRiSC10cUd3Ykc3NTNXSHc?oc=5",
-      "source": "VisitScotland",
-      "age": "20h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Brazil Sets Record for International Air Tourists - KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNU56X0ZlM1BDWlZUbWlHT2w4QjF2dTRjUXNtSzB0cy1IQTdiQTRqakVLTEs5REJiT1JNM1NWMHRNaGdzQXRVa2dqeGdIRDl0VFBaWUlRdEVPVjhJajhhWVZrVkFZQ2FCUFVMeHdkbFVEUnhNbnZlOEJTU0pycVRiMlRJNjlwR19tQVhsNzR4c3lLTUcyeVlLTmJhYWhqYzA5VFB0cTZqTkQ3U0k0YTNxM3ZHWk00TnV4?oc=5",
+      "title": "Cuba Airspace Restrictions Disrupt Mexico’s Flights - Mexico Business News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYlZtYlhIQi1EUkExQ0VWSDZveGdFNXNlZEwtdGRaVUVDZTN4SnFJNW9hRlprd0JndEtwV25UOEpUZkpaYU5wWF9SbzFTRWtZZkE0V2VrZlplQ1ZFOXJpNTFQT2MxcGRyZmhyQ1VTemVzRUpRanphUEFtTlJUUlZ1SEFOd3hVbzB0SlZtTUxKdGdiZmRzZ3lCUw?oc=5",
       "source": "Google News",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "US strikes on Cuba disrupt flights as tourism crisis deepens - Travel Tomorrow",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM015aDJlWlhjdjhHVDR6dHdGLVByZkNtTWtBVW5pU0RvcFZ4WTg2T2lkd2pJQlFBRGlLc1pQdE1tT3dwWUVUTnNmNUNXOVVwcEJnSjIxNTBMdDBiQXZick82WGI1dG90UzBGOXRDSXBFS0lwcFdUQlFKUV9VYTdNVzB1Wm8wczcwcGJYS0tjMU1fUQ?oc=5",
-      "source": "Google News",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "Huế Tourism: Visitor Numbers and Revenue Growth - KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXcxTE9hLUVwNFRfN0RwZ2xRdVhTaUZYVm5ucGlGVlhKUGNfQXZMWld6UGYyRVVIX0JEZlVTY0x1aHFKZzN0Q3pMVEpCSGdtSDVYeWhmU0w4V3pwR2lsQWpsSnJMeTc1WEU4eDhDcVFzbjFfUkVmb3lKektfWTF1bUhVZjN6cDk1czBtWkhPN1FEU1Iyc2NWLVU2dHVqV0ZGSVhZYTJBN3p2OWdkVGM0Y0JZaWdGams?oc=5",
-      "source": "JTB",
-      "age": "26 Dec",
-      "dot": "info"
-    },
-    {
-      "title": "Belize’s tourism industry closes 2026 with growing arrivals and new international opportunities - Belize News and Opinion on www.breakingbelizenews.com",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXlXTVZuV2FibG1rdFRReXcwcS1uVjctTXF4Qkt4WWJtMTgyU1BOREJPVnVmdG5Jak83YUVIaTNubk1iUDhtYmJobnFUQkpGSTdfWmJTOXJRYjNVN3dzRk9WS1h4d21Ea2tIeF9zWmJja2RwdUVnRFU1UkRWZVR6Ql9fOWVkamc4NzNSTzlmRl9yWnZwSUQ1UU5xZWExc0RncUxNdm4ycVUyVVNzdWk0ZEVvakk5Q1I3RFpLLWh0YUNCQjhIVXRUcjlRa1plRFR2RHhEaFZvVlo?oc=5",
-      "source": "Google News",
-      "age": "24 Dec",
+      "age": "29 Dec",
       "dot": "info"
     }
   ],
   "airline": [
     {
+      "title": "Toronto Pearson closes 2026 with 13 new routes and North American exclusives to Cardiff and Tirana - Aviacionline",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUW91WXZMSlFQczJ4S2Y4R0VDRHZESnZOQ1FObWh1SV9kdlB4WE5oWDg3U1RXTUlsZmJLVnRYZkFvVXppbjduNlNxSjM3XzRja0RXVUF3SndNcFBlSkdkQ3V4YnJ2cHFSVm02MFUtclVPbkRBd1NyZ0hJSGtOVWx1aEJqTlUxRU1wZ0ZFa21ObkNNV2dTZVBsd1lEbE9CQ3hiTjctWHNqN1R5WjZ4UG5EVXFva0N0aXhEUkNieHJrVFNsb0xvVFliRzR0X0tMbGFGQWw2VnlNYXNwTy04VklsSHVSQW8zQW9BNmppZjN5T1A0Z1ZzT3JvR0RTU0ZFRWROd0xpaFk0WTVSb2Rza1duTUlobGsyX1U?oc=5",
+      "source": "Google News",
+      "age": "14h ago",
+      "dot": "info"
+    },
+    {
       "title": "Breeze Airways Launches Nonstop Tampa–Montego Bay Flights, Boosting Jamaica's Winter Tourism - Caribbean National Weekly",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdVI2cHlYSTdtb3RhZktYQ21vUTJPMHBTbXc0RWRsTXdPUzVXbWlPOUJyenZlSlF6U1QwRi1lUjVJNHN1cWNsVnZsUXN2QVRqT3BfbVpmT09IUUo2UjhFV1ZBLTNRbXdJYWlTUjVfOW5KRDBMd05YVGxzVURpUjRkQm91U2cwUV9zX0hwWmdzaFp6RWdNRVhENXRWRkx3X0hteGJHeXZaTUJSLW42NnQxM0pSWVBieW9DYXhOWEpmTHVKOW9QVDAwdnI3V0hUdDFz?oc=5",
       "source": "Google News",
-      "age": "15h ago",
-      "dot": "info"
-    },
-    {
-      "title": "Jamaica flights cancelled as airlines avoid Cuba and storm hits US - Antigua News",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbnJzejFnWE9jNzByMTJnUzZjMXJUT2Z1NUJad2c2aHNMXzhTTU14QVZpdTJwSi03Z0pqYnZrOTkwZlJjTEE2TWstVU5tRHl3UExnTFVmWGJyVjl2Nm9qdkNQaE9OTjBKdFVuYk9QbVhvRFpJZ2t6bUNhclp1ZTYzN2ZnX3pqb0p6a0E?oc=5",
-      "source": "Google News",
-      "age": "yesterday",
-      "dot": "info"
-    },
-    {
-      "title": "Flights delayed - Jamaica Observer",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40RVhhTWVyTTVLWUJPRlBtUTNGbWNfb2FQLW9WVFdqd1gzSC1ZQlBrMVZmcVNmRUh3Q05ucm1aU3B4WldLSlhTRVViZ0FUWkJDSjFUWElsc0hqdFZPZGxvamlXZnRfR1BSTW9F?oc=5",
-      "source": "Google News",
-      "age": "yesterday",
+      "age": "29 Dec",
       "dot": "info"
     },
     {
       "title": "Montego Bay Airport Guide: Jamaica’s Tourist Gateway - The Aviation Hub",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45S25zU3RncFpmajhZQzh5WnNadGpHSGg5LUt5cTdIOFRROU81YkVvQmJyS0JRd0tfckpMT2s1WHBjRXFpb0ZRYjBFTmRBTVVISXIzU2pLeGd5T0tmWGdQT3FoQlVhZw?oc=5",
       "source": "Google News",
-      "age": "yesterday",
+      "age": "29 Dec",
+      "dot": "info"
+    },
+    {
+      "title": "Jamaica flights cancelled as airlines avoid Cuba and storm hits US - Antigua News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbnJzejFnWE9jNzByMTJnUzZjMXJUT2Z1NUJad2c2aHNMXzhTTU14QVZpdTJwSi03Z0pqYnZrOTkwZlJjTEE2TWstVU5tRHl3UExnTFVmWGJyVjl2Nm9qdkNQaE9OTjBKdFVuYk9QbVhvRFpJZ2t6bUNhclp1ZTYzN2ZnX3pqb0p6a0E?oc=5",
+      "source": "Google News",
+      "age": "29 Dec",
+      "dot": "info"
+    },
+    {
+      "title": "Flights delayed - Jamaica Observer",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40RVhhTWVyTTVLWUJPRlBtUTNGbWNfb2FQLW9WVFdqd1gzSC1ZQlBrMVZmcVNmRUh3Q05ucm1aU3B4WldLSlhTRVViZ0FUWkJDSjFUWElsc0hqdFZPZGxvamlXZnRfR1BSTW9F?oc=5",
+      "source": "Google News",
+      "age": "29 Dec",
       "dot": "info"
     },
     {
@@ -325,39 +372,38 @@
       "source": "Google News",
       "age": "26 Dec",
       "dot": "info"
-    },
-    {
-      "title": "Lanzarote Airport: Calima and Crosswind Divert 18 Christmas Flights - MiGFlug",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSk1VbmwxM2tUeEZwaUV3Q1NJLVo5U1AxRDNoNVJNQkRNc3kxb1ZBMVJlTk81OUEwdHpEbXZNSl9ubWRfcFZuNVlpa19GX3QzRmpBa3FrUExHV0ZLbWpjaWlqU1Fnb2dGY3Z0OU4wREtzTDQyQUJvQ3laS2lLR2RsWnlzQWM1LWpNNUhGaW5qTGJ1Z3JLTTVwbkdGRWl6YWhnNGtDQVVtOA?oc=5",
-      "source": "Google News",
-      "age": "25 Dec",
-      "dot": "info"
     }
   ],
-  "operators": [
-    {
-      "title": "Holidays to Greece, Poland, and Turkey from £21 a person - My London",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeEppWnZpc09yZENEMHN4VW9GMWwwYW5RQTdVVmxGQ3BEN0lTM0RMa3M1WGJMNmE5YXFTb09YanRSdHItZFV6Skh1aG92YXJFN1pscmNGOGRIQjJtRWt5SzlMM2Q0dVBzQ1pvYWR4UDRGaElzY2x2VmwzN3ZWbHhrX0wyYV9sbTAtSk9NVXVvbDY2QQ?oc=5",
-      "source": "Loveholidays",
-      "age": "26 Dec",
-      "dot": "info"
-    }
-  ],
+  "operators": [],
   "macro": [
     {
-      "title": "TUI discount codes for December 2026 – £100 off code - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmSU9zZlZMZlZRUjZGbnlaek02M0Z5VW9zNm5YNXFrbnAzc0d3NUlIcXNETDd0b3BWb1JpaEVydUhFcURBeVV5cFNob2U5T0ZLRWk0Wlh6bV9TWGxSV01aQ2R1V3lPWFpyLTc1WTMzaW5yN291MkE?oc=5",
-      "source": "ONS",
-      "age": "28 Dec",
+      "title": "'Mixed year for travel' sees spending with travel agents 'flatline' in 2026 despite signs of resilience - TTG Media",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVg4ek9IeVNaRmFpcC1QaTRGREpRQXVSdUVYSE1mWno4Q3lOaUxuMFYyRE1fdXpFOVJKXzE4U0FieHRGaUd1alBBMXlGeGlxeWliclJheXRpanBfQVpWdjR5R0JGeXk0MkZzMXk0bm96TTFkdVpvSUhJZnNURk02SHJ0REVuQ1JxZEt2dlB1Y1BQaDR0bnExaE5DaDRPTHhUeWNPUkJqdHlGUF9TUTJ2Q25EZHU3V0tEY0VV?oc=5",
+      "source": "CSO Ireland",
+      "age": "yesterday",
+      "dot": "info"
+    },
+    {
+      "title": "Spending with travel agents ‘flatlined’ in 2026, Barclays reveals - Travel Weekly - Home",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMnc1QlBNU1VZblZwWms4UmpFbkhoRnJaZkpUR2VVazlPcXZzR3J0LXlTeWY5c3pnMTNDVTZuaE1pdlRXS29DOVgtanU0RnkxQTl3VHM2VVBxMm1NdmRkTTNOYnRWUEEtU21BSldyMFdkWHZMQVZSdDdLTDhvRVJDU1pyZURLUTg2b1dRRTdJRFVBRHI4a2t1NlRYNVJ1OGFsTkdJ?oc=5",
+      "source": "CSO Ireland",
+      "age": "yesterday",
+      "dot": "info"
+    },
+    {
+      "title": "Cautious shoppers send consumer card spending up 0.9% year-on-year - The Irish News",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRTZkRkptNUpmZ0NDb19PMmZKMWh3WjRHckhmMGNTM1NZeU1xZjc5TFE4UDNUQi1Ca01Bc3ZWa2ZxdjFCTThOVnVVZzNuczkyb04tU01JT2VaWTNta2k5N3JwQ0gxX01XdG14S3Vib285end5ZjVicFhEUXVUbW5aTEp0cHIwRm40YUhaYUhZRHRFYzBnT1g4VTVkbHdnR28zd0dQRlZmeldONjFGTHJiemF0YngybFhOYm9Mc1R4eWZ3U2xjU1NDbjJhUGg?oc=5",
+      "source": "CSO Ireland",
+      "age": "yesterday",
       "dot": "info"
     }
   ],
   "events": [
     {
-      "title": "Triptii Dimri Shares A Glimpse Of Her Masai Mara Safari: A 4-Day Travel Itinerary To Explore Kenya's Wildli - News18",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSXpUWVR6S1l6V2U5dlRNOHk2Z29TbmVSZW9QYkZjdm92Um1KazVrV21ORHpXdEZNYmM1WkczVzRJM3p3MkxZNHdEQkptNkhSTlZDX1pXR2JHSndUMTJLRTBtZzNWQ2FUZEI5enVNN3BuWXljRVBHaG5JSFJjTnR1YmxYdXNTNUE2dEhxQzZ4dzA1R1VfR3YtWE9ZOEY1NmZyQUF4VHlUMjBKZkpTTTVBMy0yeG9iNFlQbC1tWDdKLUhCTE1FN2FfX3pzT2gzU0hSZGZyR2ctdmk4WmtrNjlicXdSbkdURmh5OXdtNWdiNk5BdnF0SVVwdGFSUl9LaEhrZ2JhVDhUWdIBjAJBVV95cUxPQkVqc3dwcHJCY3F3eTBjTF9MQVpiVmYtY3JjdW9SVHpiZWpQU0FXZDU5MllqRjFwQThoWjhOZXdadzJ0aGlDdG5VMnNRQ1F6bGFxcnpma250MVV1M2h1UzJzckFBVjN2M3pRajh3NjNnd1E2RzJteTZ4SEQ3di00YUx5eW5zNzlLcUx1Q3VPR2Z0MGctNnpSbThWLVNRNUw0OFNPUVlOWnRnYWJYLU1IRGxBOEFqck1DeHkyajdsOGlzcnpkdVN6X0dDdWJjZU1TRWhKYW92U1NseFV2VUItY1RWM2otVlpnaGo0dFowM3FNREtXaTNUcGk0ODZLYzdWRllDVTBfeFk4VWRq?oc=5",
+      "title": "Spain's long-distance race calendar 2027: dates and events - Triatlón Noticias",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzdkVzlrNmFyUmZRTVpaSDJVOEFVXzNpYnNwQTZqYnByYldDdUVqY1lBbUFpY1prcmg3X05WUlY3bmVUUEw3T2J2Ukg4N2Zuajl3YldWdUVXZERxOE5weWZuWHp3OXJpbUxDaWkteEdvYTdsSWVnLW1OQndGZmxVOWEzUHp1RXAxQnNEM0x6bFhhbXpLZGc?oc=5",
       "source": "Google News",
-      "age": "22h ago",
+      "age": "29 Dec",
       "dot": "info"
     }
   ],
